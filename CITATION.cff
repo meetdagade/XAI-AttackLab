@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and cite the datasets separately as described in DATA_AVAILABILITY.md."
+title: "XAI-AttackLab"
+type: software
+authors:
+  - family-names: Dagade
+    given-names: Meet
+version: "0.1.0"
+license: MIT
+abstract: "Offline measurement of explanation stability under feature constraints on archived network flows."
+keywords:
+  - explainability
+  - network intrusion detection
+  - reproducibility

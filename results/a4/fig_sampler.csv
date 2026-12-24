@@ -1,0 +1,13 @@
+dataset,period,arm,n,returned,acceptance,return_rate,label,source
+CIC,A2,rejection,2000,196.0,0.00032656250000000003,0.098,post hoc,results/a3/p1_sampler.csv
+CIC,A2,repair replay,2000,,1.0,,post hoc,results/a3/p1_sampler.csv
+CIC,A3,RS+repair,1000,1000.0,1.0,1.0,exploratory,results/a3/arms.csv
+CIC,A4,RS+repair,2929,2929.0,1.0,1.0,exploratory,results/a4/primary_arms.csv
+ToN,A2,rejection,2000,1871.0,0.015546875,0.9355,post hoc,results/a3/p1_sampler.csv
+ToN,A2,repair replay,2000,,1.0,,post hoc,results/a3/p1_sampler.csv
+ToN,A3,RS+repair,1000,1000.0,1.0,1.0,exploratory,results/a3/arms.csv
+ToN,A4,RS+repair,3000,3000.0,1.0,1.0,exploratory,results/a4/primary_arms.csv
+UNSW,A2,rejection,2000,241.0,0.0004078125,0.1205,post hoc,results/a3/p1_sampler.csv
+UNSW,A2,repair replay,2000,,1.0,,post hoc,results/a3/p1_sampler.csv
+UNSW,A3,RS+repair,1000,1000.0,1.0,1.0,exploratory,results/a3/arms.csv
+UNSW,A4,RS+repair,3000,3000.0,1.0,1.0,exploratory,results/a4/primary_arms.csv

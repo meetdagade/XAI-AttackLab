@@ -1,0 +1,4 @@
+dataset,archive_rows,positive_pairs,prior_pool_pairs,prior_draw_pairs,pool_available_pairs,pool_positive_rows,pool_capped_upper_bound,draw_available_pairs,draw_positive_rows,draw_capped_upper_bound,all_available_pairs,all_positive_rows,all_capped_upper_bound
+UNSW,2365424,40,148,151,0,0,0,0,0,0,40,127693,800
+CIC,20115529,4503,112746,141947,3256,504492,10573,3071,9357,9147,4503,2600903,20179
+ToN,27520260,1258,2037,2363,408,16512,2911,383,2722,2483,1258,10728046,19366

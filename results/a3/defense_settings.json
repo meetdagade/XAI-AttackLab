@@ -1,0 +1,13 @@
+{
+  "noise_sd": 0.05,
+  "antithetic_pairs": 4,
+  "augmentation_sd": 0.05,
+  "extra_seeds": [
+    1000,
+    2000,
+    3000,
+    4000
+  ],
+  "cap": 100,
+  "validation_cap": 5
+}

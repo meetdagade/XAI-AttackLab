@@ -1,0 +1,72 @@
+"""Regenerate the manuscript-independent results summary from saved tables."""
+from netflow_inference import pd,np,out,local,table,Path
+from netflow_extract import read,digest
+def report():
+    lines=["# NetFlow v3 results under A1 and A2"]
+    def say(text): lines.extend(["",text])
+    def csv(name): return pd.read_csv(out/f"{name}.csv")
+    def show(name,frame):
+        say(f"[{name}.csv](results/a2/{name}.csv)\n\n"+table(frame))
+    design=read(out/"design.json")
+    inf=csv("inference")
+    p=inf[inf.contrast=="practical"]
+    cost=inf[inf.contrast=="cost"]
+    meets=p[(p.low>.05)&(p.holm<.05)&(p.status=="complete")]
+    assert list(meets.dataset)==["ToN"] and cost.status.eq("descriptive").all()
+    say("**Only ToN clears the practical threshold.** The prespecified all-source criterion fails. The primary drift cost is positive among paired returns in each source, but incomplete pairing prevents a confirmatory magnitude claim. Most CIC and UNSW feasibility searches have no return. See the coverage and inference tables below. This study measures explanation stability in archived feature space. It does not measure live evasion, packet realizability or analyst behavior.")
+    say("## Coverage and clean performance")
+    say("The frozen settings are in [design.json](results/a2/design.json), [pilot report](PILOT_REPORT.md) and [A2](AMENDMENT_A2.md). Local timing projections in budget.csv led to smaller secondary caps before scoring. All planned splits were retained. Counts sum repeated appearances across splits. AP, F1 and Brier are split means at frozen validation cutoffs where applicable. Per-split reliability bins, cutoffs and group counts are local in data/a2/<stage>_clean.csv and results/build1/splits.csv. Family coverage is in results/a2/<stage>_coverage.csv.")
+    show("budget",csv("budget")[["stage","cap","cases","hours"]])
+    show("primary_clean",csv("primary_clean"))
+    show("tree_clean",csv("tree_clean"))
+    say("## Primary decision and constraint cost")
+    say("A changed top-five set with the positive prediction preserved counts as an event. Failures count as zero. Rates and drift average fresh repeats within case, cases within unordered pair, then pairs within split and splits within dataset. Flow columns instead average cases. Conditional change and D omit missing returns. The flip column uses the best admissible candidate before conditioning on prediction, including failures in the denominator. Unavailable means no admissible candidate at all.")
+    a=csv("primary_arms")
+    show("primary_arms",a[a.arm.isin(["numeric","feasible"])][["dataset","arm","cases","returns","event","event_flow","control","preserve","conditional","flip","unavailable"]])
+    say("Constraint cost is numeric-only D minus feasibility D on common returns. Practical excess is feasibility event minus matched unchanged event over the entire selected cohort. Corrected intervals use the Nadeau–Bengio standard error and actual sealed/train group ratios in [contrasts.csv](results/a2/contrasts.csv). Holm adjusts the two-sided practical tests against 0.05 across sources as amended. A low adjusted p-value for UNSW points below the threshold. A1 removes the cost zero-null test. The descriptive cost intervals, posterior and pooling apply only to observed pairs.")
+    show("inference",inf[["dataset","contrast","n","total","mean","flow","low","high","p","holm","status"]])
+    say("The paired percentile bootstrap resamples all selected pairs together with multiplicity weights and preserves repeated appearances across splits. Intervals condition on fitted models. Replicates with an empty split are invalid. A preliminary reduction used the return subset for cost. Its original output is in data/a2/initial_subset_bootstrap.csv. The table uses the full pair universe for both contrasts as specified. This correction affects only descriptive cost bootstrap columns. No scoring was repeated for it.")
+    show("inference",inf[["dataset","contrast","bootstrap_low","bootstrap_high","invalid","rho","below","rope","above","above05"]])
+    say("Below, rope and above are correlated-t posterior masses relative to [−0.02, 0.02]. Above05 is the probability of exceeding 0.05. The 0.95 support convention applies only with adequate pairing. The exploratory normal hierarchical model integrates the normal mean and latent effects analytically and uses numerical quadrature for the half-normal heterogeneity prior. The table shows the shared mean and between-source SD with equal-tail credible limits. Leave-one-source-out fits for both prior scales appear in the same file.")
+    pool=csv("pooling")
+    show("pooling",pool[pool.omitted=="none"])
+    say("## Rule binding and search behavior")
+    say("Binding uses every rounded numeric-only proposal, including repeats and proposals outside the decoded radius. Individual failures overlap. Primary and extended denote rejection by each conjunction. Additional radius and round-trip checks can increase the rejection count. A selected violation in an unconstrained arm is reported as bad. D and selected_D refer to fresh and original selections respectively.")
+    show("primary_binding",csv("primary_binding").set_index("dataset").drop(columns=["variant","radius"]).T.rename_axis("rule").reset_index())
+    show("primary_arms",a[["dataset","arm","returns","bad","rejects","D","selected_D","event","low_n","sensitivity","disagreement"]])
+    say("Low_n counts preserved returns with absolute probability change at most 0.05. Sensitivity is their event rate. Disagreement counts changed sets with unchanged top lead over all cases. The same file reports sign flips, Jaccard, changed-prediction drift, raw selection, common-valid events and repeat dispersion. See primary_shifts.csv for absolute shifts by validation quartile and primary_diagnostics.csv for diagnostic rule failure rates before and after, with post rates conditional on returns.")
+    say("## Secondary comparisons")
+    say("The factorial uses shared true positives across all variants. Bits 1, 2 and 4 toggle addresses, ports and TTL respectively. Differences subtract the named reference within matched cases and include reranked shared features. Radii use a separately paired primary-radius reference. Extended excludes additional-rule failures from that arm only and compares remaining anchors with primary feasibility. All secondary results are descriptive. Blank estimates indicate absent observations.")
+    show("factorial_clean",csv("factorial_clean")[["dataset","variant","eligible","common","selected","ap","f1","brier"]])
+    for stage in ["factorial","radius","extended"]:
+        if stage=="extended": show("excluded",csv("excluded"))
+        show(stage+"_differences",csv(stage+"_differences")[["dataset","arm","comparison","n","paired_D","D","event","shared_event"]])
+    boundary=read(out/"boundary.json")
+    say(f"**TreeSHAP is exploratory.** The first attempt stopped at the frozen additivity assertion. On {boundary['n']} validation inputs placed at split boundaries, {sum(x>=1e-4 for x in boundary['before'])} exceeded the tolerance before correction and {sum(x>=1e-4 for x in boundary['after'])} afterward. See [boundary.json](results/a2/boundary.json). The replay used the largest representable float32 value no greater than each double split in the explainer only. This preserves the forest comparison on its input grid. The original partial output stays in data/a2/test/tree and the replay in its exploratory subdirectory. The access log records both attempts.")
+    say("TreeSHAP and LIME use the four supported comparisons on the primary artifact configuration. LIME noise and noise_D come from independent unchanged repeats. Fresh pairs use common random seeds, including the matched unchanged control, so the independent noise floor answers a different question. The selected control shows the result of searching over unchanged seeds. No LIME inference is warranted.")
+    for stage in ["tree","lime_mlp","lime_rf"]:
+        show(stage+"_arms",csv(stage+"_arms")[["dataset","arm","cases","returns","D","event","noise","noise_D","control_selected","control"]])
+    say("## Validation shortcuts and exclusions")
+    sc=csv("shortcut")
+    sc["rank"]=sc.groupby("dataset").ig.rank(method="first",ascending=False)
+    say("IG is the mean normalized absolute contribution on the saved Build 1 validation noise anchors. Trees have maximum depth three. Single AP and full AP use training fits and validation scoring. Loss is the average paired AP drop from refitting without that feature on splits where it ranked in the IG top five. Negative values mean improvement. The shallow-tree ablation measures reliance of that baseline only. The MLP rankings alone cannot establish causal dependence.")
+    show("shortcut",sc[sc["rank"]<=5].sort_values(["dataset","rank"])[["dataset","feature","ig","single_ap","full_ap","without_ap","ablation_splits","loss"]])
+    say("Best single-feature baseline by mean validation AP, chosen descriptively.")
+    show("shortcut",sc.loc[sc.groupby("dataset").single_ap.idxmax(),["dataset","feature","single_ap","single_f1","full_ap"]])
+    say("UNSW before_draw counts full scout matches across the archive. Other columns concern the sampled draw only. Source files are data/build1/0/scout_full.npy, data/netflow_v3/0.zip and data/build1/0/draw.parquet.")
+    show("unsw",csv("unsw"))
+    ton=read(Path("data/build1/1/counts.json"))
+    t=ton["reasons"]
+    say(f"ToN lost {t['duplicate']:,} within-draw duplicate rows and {t['primary_conflict']:,} conflicting rows. Scout primary matches removed another {t['scout_primary']:,}. Of {ton['draw']:,} drawn rows, {t['retain']:,} remained before split-specific encoding purges. Source is data/build1/1/counts.json. See results/build1/splits.csv for later purges.")
+    say("## Files, limits and resume")
+    times=csv("run_times")
+    say(f"Logged scoring attempts took {times.seconds.sum()/3600:.2f} hours in total, including the interrupted TreeSHAP stage. The budget table above gives projections. The following elapsed seconds come from the access log. [Verification](results/a2/verification.csv) gives physical slot totals, shared controls, rejects, returns and feasible violations. Shared control streams are executed once per case and reused across equivalent arms. Totals exclude model setup and the once-per-model benign target.")
+    show("run_times",times)
+    say("Each results/a2/<stage> prefix has _clean.csv, _coverage.csv, _arms.csv, _diagnostics.csv, _families.csv, _shifts.csv and _compute.csv. Numeric stages also have _binding.csv. Diagnostics, family summaries and shifts use flow counts or means. Compute files count scored candidates and fresh selected repeats separately from shared baselines. Forward rows include explainer model evaluations, with TreeSHAP additivity calls and LIME neighborhood rows. RSS is sampled at arm completion. Slot parity does not imply equal computation.")
+    say("The [access log](ANALYSIS_PLAN.md) points to local data/a2/test/<stage>/access*.json and complete.json. Split directories <key>/<seed> hold coverage, scores, feature order and done.json digests. Each <variant>_<radius>/<source ID>.json and .npz pair holds results, trajectories, original and selected vectors and signed contributions. Settings and seeds reproduce intermediate proposals. Raw records and models stay local. The pilot report documents implementation adaptations and unsupported methods.")
+    stages=" ".join(design["stages"])
+    say("Run from the repository root in the original environment. The runner skips completed stages and reuses completed case receipts. Run reduction only on completed stages.\n\n~~~powershell\n.venv/Scripts/python -B scripts/a2_run.py all\n.venv/Scripts/python -B scripts/netflow_extract.py "+stages+"\n.venv/Scripts/python -B scripts/netflow_verify.py\n.venv/Scripts/python -B scripts/netflow_summary.py\n~~~")
+    import re
+    doc=re.sub(r"(?<![\w/])(data/[^ ]*<[^ ]+|results/a2/[^ ]*<[^ ]+|<key>/<seed>|<variant>_<radius>/<source ID>.json)",lambda m:"`"+m[0]+"`","\n".join(lines))
+    Path("RESULTS_SUMMARY.md").write_text(doc+"\n",encoding="utf8")
+if __name__=="__main__": report()

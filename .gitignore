@@ -1,0 +1,90 @@
+# Environments and tools
+.venv/
+venv/
+tools/
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data (do NOT commit datasets)
+data/
+archive (1)/
+archive (1).zip
+*.parquet
+*.csv.gz
+*.zip
+
+# Large ML artifacts / caches
+mlruns/
+mlartifacts/
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npz.bak
+
+# LaTeX aux files (keep main.tex, .bib, main.pdf)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Logs / temp / OS
+logs/*.log.tmp
+.DS_Store
+Thumbs.db
+*.tmp
+Enable-Codex-Full-Access.cmd
+
+# Cloned external toolkit (URL recorded in README/DECISIONS)
+research-audit-toolkit/
+results/models_cache/
+
+
+# Local pre-repair snapshots and rendering checks
+logs/pre_repair/
+logs/repair_*
+logs/report.err
+logs/print*.png
+logs/plots.png
+
+.gravitas/
+logs/
+results/audit/figure_audit/
+results/audit/monitor_recheck/crops/
+results/audit/monitor_recheck/cvd/
+results/audit/monitor_recheck/flags/
+results/audit/monitor_recheck/pages/
+
+results/audit_2/figure_audit/**/*.png
+
+# Repair-round 3 large local checkpoints
+results/repair3/vectors/
+results/repair3/pool_*.npz
+results/audit_*/**/*.png
+
+# Large repair-round aggregate CSVs are reproducible from per-cell compressed archives.
+results/repair3/monitor_rows.csv
+results/repair3/monitor_final_rows.csv
+results/repair3/calmatch_rows.csv
+results/repair3/factmon_rows.csv
+results/repair3/cicmon_rows.csv
+
+tools/mermaid/
+results/review/features/
+
+# Private historical traces, including files tracked in older revisions.
+/results/raw/
+/results/repair3/*_rows.csv
+/results/a3/p1_acceptance.csv
+/results/a2/boundary.json
+/dist/

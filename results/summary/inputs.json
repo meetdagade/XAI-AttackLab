@@ -1,0 +1,10 @@
+[
+    {
+        "Hash":  "A0270AEB2219AAA686551CDF6D4F94C4478B69F819225176149606CD1492D5E1",
+        "File":  "UNSW_NB15_testing-set.parquet"
+    },
+    {
+        "Hash":  "F6989E65032E75770F37A5FA64D1D556EFFD6AC6240C99B0AB4DF73B490C1918",
+        "File":  "UNSW_NB15_training-set.parquet"
+    }
+]

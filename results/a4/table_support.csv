@@ -1,0 +1,10 @@
+dataset,period,cases,unique_ids,pairs,largest_pair_within_split,splits,min_pairs,max_pairs,min_cases,max_cases,label
+CIC,A3,1000,859,12,73,5,4,8,200,200,post hoc
+ToN,A3,1000,946,36,60,5,22,26,200,200,post hoc
+UNSW,A3,1000,892,15,32,5,9,10,200,200,post hoc
+CIC,A4,2929,1109,545,20,15,92,114,155,200,exploratory
+ToN,A4,3000,1592,337,17,15,58,71,200,200,exploratory
+UNSW,A4,3000,2938,40,20,15,13,14,200,200,exploratory
+CIC,pooled,3929,1968,557,73,20,4,114,155,200,exploratory
+ToN,pooled,4000,2538,373,60,20,22,71,200,200,exploratory
+UNSW,pooled,4000,3830,40,32,20,9,14,200,200,exploratory

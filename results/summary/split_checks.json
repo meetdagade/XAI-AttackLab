@@ -1,0 +1,18 @@
+{
+  "pooled": 257673,
+  "groups": 138842,
+  "conflicts": 438,
+  "conflicting_rows": 9287,
+  "retained": 138404,
+  "raw_duplicate_vectors": 0,
+  "42": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "101": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

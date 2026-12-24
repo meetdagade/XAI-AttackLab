@@ -1,0 +1,4 @@
+dataset,n,returned,rate,acceptance,median,repair,status
+CIC,2000,196,0.098,0.00032656250000000003,0.0,1.0,"exploratory post hoc, A2 test data already seen"
+ToN,2000,1871,0.9355,0.015546875,0.015625,1.0,"exploratory post hoc, A2 test data already seen"
+UNSW,2000,241,0.1205,0.0004078125,0.0,1.0,"exploratory post hoc, A2 test data already seen"

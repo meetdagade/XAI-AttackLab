@@ -1,0 +1,7 @@
+dataset,stage,splits,cases,slots,arm_runs,constrained_runs,violations,complete_ratios_checked,shared_baselines_checked
+CIC,test,5,1000,2560000,8000,3000,0,9,27
+ToN,test,5,1000,2560000,8000,3000,0,9,9
+UNSW,test,5,1000,2560000,8000,3000,0,8,27
+CIC,defense,3,300,384000,1200,1200,0,3,27
+ToN,defense,3,300,384000,1200,1200,0,3,9
+UNSW,defense,3,300,384000,1200,1200,0,3,27

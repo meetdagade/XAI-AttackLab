@@ -1,0 +1,93 @@
+{
+  "stages": {
+    "primary": [
+      200,
+      [
+        "continuous",
+        "numeric",
+        "feasible",
+        "Fataki",
+        "Mia",
+        "PGD",
+        "PGDnumeric",
+        "CAPGD",
+        "hybrid"
+      ]
+    ],
+    "factorial": [
+      50,
+      [
+        "numeric",
+        "feasible"
+      ]
+    ],
+    "radius": [
+      50,
+      [
+        "numeric",
+        "feasible"
+      ]
+    ],
+    "extended": [
+      200,
+      [
+        "extended"
+      ]
+    ],
+    "tree": [
+      8,
+      [
+        "numeric",
+        "feasible",
+        "Fataki",
+        "Mia"
+      ]
+    ],
+    "lime_mlp": [
+      4,
+      [
+        "numeric",
+        "feasible",
+        "Fataki",
+        "Mia"
+      ]
+    ],
+    "lime_rf": [
+      4,
+      [
+        "numeric",
+        "feasible",
+        "Fataki",
+        "Mia"
+      ]
+    ]
+  },
+  "workers": 3,
+  "step": 0.5,
+  "iters": 20,
+  "seeds": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "secondary": [
+    41,
+    42,
+    43
+  ],
+  "slots": 320,
+  "pilot": 20,
+  "main": 0.1,
+  "sweep": [
+    0.05,
+    0.25,
+    0.5
+  ]
+}

@@ -1,0 +1,4 @@
+dataset,variant,radius,arm,explained,forward_rows,ig_grad_rows,lime_draws,gradients,seconds,peak_sample
+CIC,0,0.1,extended,672,43040,43008,0,0,2.3392276999293244,904413184
+ToN,0,0.1,extended,33994,2179550,2175616,0,0,16.29450309996173,702504960
+UNSW,0,0.1,extended,883,56555,56512,0,0,2.4431315001638723,842817536

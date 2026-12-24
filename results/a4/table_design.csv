@@ -1,0 +1,2 @@
+first_key,last_key,refits,datasets,primary_cases,pair_cap,primary_slots,radius,step_fraction,batches,starts,IG_steps,repeat_count,draw_seed,bootstrap_seed,draws,material_limit,material_level,equivalence_level,equivalence_low,equivalence_high,secondary_splits,secondary_cases,base_hidden,wide_hidden,wide_seed_offset,extended_relations,source
+66,80,15,3,200,20,320,0.1,0.5,20,16,64,20,66,41,10000,1.1,0.95,0.9,0.9,1.1,5,100,64-32,128-64-32,10000,12,AMENDMENT_A4.md

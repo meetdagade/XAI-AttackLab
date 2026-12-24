@@ -1,0 +1,1561 @@
+period,dataset,seed,relation,scope,rows,passed,failed,rate
+A3,UNSW,61,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,30179,30179,0,1.0
+A3,UNSW,61,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,30179,30179,0,1.0
+A3,UNSW,61,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,30179,30179,0,1.0
+A3,UNSW,61,MIN_TTL <= MAX_TTL,primary,30179,30179,0,1.0
+A3,UNSW,61,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,30179,30179,0,1.0
+A3,UNSW,61,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,30179,30179,0,1.0
+A3,UNSW,61,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,30179,30179,0,1.0
+A3,UNSW,61,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,30179,30179,0,1.0
+A3,UNSW,61,positive packets,primary,30179,30179,0,1.0
+A3,UNSW,61,flags OR,primary,30179,30179,0,1.0
+A3,UNSW,61,nonTCP zeros,primary,30179,30179,0,1.0
+A3,UNSW,61,ICMP quotient,primary,30179,30179,0,1.0
+A3,UNSW,61,IN bytes >= packets,extended,30179,30179,0,1.0
+A3,UNSW,61,IN bytes <= packets * longest,extended,30179,30179,0,1.0
+A3,UNSW,61,IN bytes <= packets * max IP,extended,30179,30179,0,1.0
+A3,UNSW,61,IN duration <= flow,extended,30179,30179,0,1.0
+A3,UNSW,61,IN zero packet implies zero bytes,extended,30179,30179,0,1.0
+A3,UNSW,61,OUT bytes >= packets,extended,30179,30179,0,1.0
+A3,UNSW,61,OUT bytes >= packets * shortest,extended,30179,30177,2,0.999933728751781
+A3,UNSW,61,OUT bytes <= packets * longest,extended,30179,30179,0,1.0
+A3,UNSW,61,OUT bytes >= packets * min IP,extended,30179,30177,2,0.999933728751781
+A3,UNSW,61,OUT bytes <= packets * max IP,extended,30179,30179,0,1.0
+A3,UNSW,61,OUT duration <= flow,extended,30179,30179,0,1.0
+A3,UNSW,61,OUT zero packet implies zero bytes,extended,30179,30179,0,1.0
+A3,UNSW,61,all_primary,primary,30179,30179,0,1.0
+A3,UNSW,61,all_extended,extended,30179,30177,2,0.999933728751781
+A3,CIC,61,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,46367,46367,0,1.0
+A3,CIC,61,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,46367,46367,0,1.0
+A3,CIC,61,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,46367,46367,0,1.0
+A3,CIC,61,MIN_TTL <= MAX_TTL,primary,46367,46367,0,1.0
+A3,CIC,61,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,46367,46367,0,1.0
+A3,CIC,61,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,46367,46367,0,1.0
+A3,CIC,61,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,46367,46367,0,1.0
+A3,CIC,61,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,46367,46367,0,1.0
+A3,CIC,61,positive packets,primary,46367,46367,0,1.0
+A3,CIC,61,flags OR,primary,46367,46367,0,1.0
+A3,CIC,61,nonTCP zeros,primary,46367,46367,0,1.0
+A3,CIC,61,ICMP quotient,primary,46367,46367,0,1.0
+A3,CIC,61,IN bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,61,IN bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,61,IN bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,61,IN duration <= flow,extended,46367,46355,12,0.9997411952466193
+A3,CIC,61,IN zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,61,OUT bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,61,OUT bytes >= packets * shortest,extended,46367,46367,0,1.0
+A3,CIC,61,OUT bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,61,OUT bytes >= packets * min IP,extended,46367,46367,0,1.0
+A3,CIC,61,OUT bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,61,OUT duration <= flow,extended,46367,46367,0,1.0
+A3,CIC,61,OUT zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,61,all_primary,primary,46367,46367,0,1.0
+A3,CIC,61,all_extended,extended,46367,46355,12,0.9997411952466193
+A3,ToN,61,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,13343,13343,0,1.0
+A3,ToN,61,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,13343,13343,0,1.0
+A3,ToN,61,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,13343,13343,0,1.0
+A3,ToN,61,MIN_TTL <= MAX_TTL,primary,13343,13343,0,1.0
+A3,ToN,61,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,13343,13343,0,1.0
+A3,ToN,61,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,13343,13343,0,1.0
+A3,ToN,61,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,13343,13343,0,1.0
+A3,ToN,61,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,13343,13343,0,1.0
+A3,ToN,61,positive packets,primary,13343,13343,0,1.0
+A3,ToN,61,flags OR,primary,13343,13343,0,1.0
+A3,ToN,61,nonTCP zeros,primary,13343,13343,0,1.0
+A3,ToN,61,ICMP quotient,primary,13343,13343,0,1.0
+A3,ToN,61,IN bytes >= packets,extended,13343,13343,0,1.0
+A3,ToN,61,IN bytes <= packets * longest,extended,13343,13343,0,1.0
+A3,ToN,61,IN bytes <= packets * max IP,extended,13343,13343,0,1.0
+A3,ToN,61,IN duration <= flow,extended,13343,13343,0,1.0
+A3,ToN,61,IN zero packet implies zero bytes,extended,13343,13343,0,1.0
+A3,ToN,61,OUT bytes >= packets,extended,13343,13343,0,1.0
+A3,ToN,61,OUT bytes >= packets * shortest,extended,13343,13342,1,0.9999250543356066
+A3,ToN,61,OUT bytes <= packets * longest,extended,13343,13343,0,1.0
+A3,ToN,61,OUT bytes >= packets * min IP,extended,13343,13342,1,0.9999250543356066
+A3,ToN,61,OUT bytes <= packets * max IP,extended,13343,13343,0,1.0
+A3,ToN,61,OUT duration <= flow,extended,13343,13343,0,1.0
+A3,ToN,61,OUT zero packet implies zero bytes,extended,13343,13343,0,1.0
+A3,ToN,61,all_primary,primary,13343,13343,0,1.0
+A3,ToN,61,all_extended,extended,13343,13342,1,0.9999250543356066
+A3,UNSW,62,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,30178,30178,0,1.0
+A3,UNSW,62,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,30178,30178,0,1.0
+A3,UNSW,62,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,30178,30178,0,1.0
+A3,UNSW,62,MIN_TTL <= MAX_TTL,primary,30178,30178,0,1.0
+A3,UNSW,62,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,30178,30178,0,1.0
+A3,UNSW,62,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,30178,30178,0,1.0
+A3,UNSW,62,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,30178,30178,0,1.0
+A3,UNSW,62,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,30178,30178,0,1.0
+A3,UNSW,62,positive packets,primary,30178,30178,0,1.0
+A3,UNSW,62,flags OR,primary,30178,30178,0,1.0
+A3,UNSW,62,nonTCP zeros,primary,30178,30178,0,1.0
+A3,UNSW,62,ICMP quotient,primary,30178,30178,0,1.0
+A3,UNSW,62,IN bytes >= packets,extended,30178,30178,0,1.0
+A3,UNSW,62,IN bytes <= packets * longest,extended,30178,30178,0,1.0
+A3,UNSW,62,IN bytes <= packets * max IP,extended,30178,30178,0,1.0
+A3,UNSW,62,IN duration <= flow,extended,30178,30178,0,1.0
+A3,UNSW,62,IN zero packet implies zero bytes,extended,30178,30178,0,1.0
+A3,UNSW,62,OUT bytes >= packets,extended,30178,30178,0,1.0
+A3,UNSW,62,OUT bytes >= packets * shortest,extended,30178,30176,2,0.9999337265557691
+A3,UNSW,62,OUT bytes <= packets * longest,extended,30178,30178,0,1.0
+A3,UNSW,62,OUT bytes >= packets * min IP,extended,30178,30176,2,0.9999337265557691
+A3,UNSW,62,OUT bytes <= packets * max IP,extended,30178,30178,0,1.0
+A3,UNSW,62,OUT duration <= flow,extended,30178,30178,0,1.0
+A3,UNSW,62,OUT zero packet implies zero bytes,extended,30178,30178,0,1.0
+A3,UNSW,62,all_primary,primary,30178,30178,0,1.0
+A3,UNSW,62,all_extended,extended,30178,30176,2,0.9999337265557691
+A3,CIC,62,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,46364,46364,0,1.0
+A3,CIC,62,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,46364,46364,0,1.0
+A3,CIC,62,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,46364,46364,0,1.0
+A3,CIC,62,MIN_TTL <= MAX_TTL,primary,46364,46364,0,1.0
+A3,CIC,62,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,46364,46364,0,1.0
+A3,CIC,62,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,46364,46364,0,1.0
+A3,CIC,62,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,46364,46364,0,1.0
+A3,CIC,62,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,46364,46364,0,1.0
+A3,CIC,62,positive packets,primary,46364,46364,0,1.0
+A3,CIC,62,flags OR,primary,46364,46364,0,1.0
+A3,CIC,62,nonTCP zeros,primary,46364,46364,0,1.0
+A3,CIC,62,ICMP quotient,primary,46364,46364,0,1.0
+A3,CIC,62,IN bytes >= packets,extended,46364,46364,0,1.0
+A3,CIC,62,IN bytes <= packets * longest,extended,46364,46364,0,1.0
+A3,CIC,62,IN bytes <= packets * max IP,extended,46364,46364,0,1.0
+A3,CIC,62,IN duration <= flow,extended,46364,46353,11,0.9997627469588474
+A3,CIC,62,IN zero packet implies zero bytes,extended,46364,46364,0,1.0
+A3,CIC,62,OUT bytes >= packets,extended,46364,46364,0,1.0
+A3,CIC,62,OUT bytes >= packets * shortest,extended,46364,46364,0,1.0
+A3,CIC,62,OUT bytes <= packets * longest,extended,46364,46364,0,1.0
+A3,CIC,62,OUT bytes >= packets * min IP,extended,46364,46364,0,1.0
+A3,CIC,62,OUT bytes <= packets * max IP,extended,46364,46364,0,1.0
+A3,CIC,62,OUT duration <= flow,extended,46364,46364,0,1.0
+A3,CIC,62,OUT zero packet implies zero bytes,extended,46364,46364,0,1.0
+A3,CIC,62,all_primary,primary,46364,46364,0,1.0
+A3,CIC,62,all_extended,extended,46364,46353,11,0.9997627469588474
+A3,ToN,62,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,13362,13362,0,1.0
+A3,ToN,62,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,13362,13362,0,1.0
+A3,ToN,62,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,13362,13362,0,1.0
+A3,ToN,62,MIN_TTL <= MAX_TTL,primary,13362,13362,0,1.0
+A3,ToN,62,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,13362,13362,0,1.0
+A3,ToN,62,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,13362,13362,0,1.0
+A3,ToN,62,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,13362,13362,0,1.0
+A3,ToN,62,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,13362,13362,0,1.0
+A3,ToN,62,positive packets,primary,13362,13362,0,1.0
+A3,ToN,62,flags OR,primary,13362,13362,0,1.0
+A3,ToN,62,nonTCP zeros,primary,13362,13362,0,1.0
+A3,ToN,62,ICMP quotient,primary,13362,13362,0,1.0
+A3,ToN,62,IN bytes >= packets,extended,13362,13362,0,1.0
+A3,ToN,62,IN bytes <= packets * longest,extended,13362,13362,0,1.0
+A3,ToN,62,IN bytes <= packets * max IP,extended,13362,13362,0,1.0
+A3,ToN,62,IN duration <= flow,extended,13362,13362,0,1.0
+A3,ToN,62,IN zero packet implies zero bytes,extended,13362,13362,0,1.0
+A3,ToN,62,OUT bytes >= packets,extended,13362,13362,0,1.0
+A3,ToN,62,OUT bytes >= packets * shortest,extended,13362,13361,1,0.9999251609040563
+A3,ToN,62,OUT bytes <= packets * longest,extended,13362,13362,0,1.0
+A3,ToN,62,OUT bytes >= packets * min IP,extended,13362,13361,1,0.9999251609040563
+A3,ToN,62,OUT bytes <= packets * max IP,extended,13362,13362,0,1.0
+A3,ToN,62,OUT duration <= flow,extended,13362,13362,0,1.0
+A3,ToN,62,OUT zero packet implies zero bytes,extended,13362,13362,0,1.0
+A3,ToN,62,all_primary,primary,13362,13362,0,1.0
+A3,ToN,62,all_extended,extended,13362,13361,1,0.9999251609040563
+A3,UNSW,63,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,30388,30388,0,1.0
+A3,UNSW,63,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,30388,30388,0,1.0
+A3,UNSW,63,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,30388,30388,0,1.0
+A3,UNSW,63,MIN_TTL <= MAX_TTL,primary,30388,30388,0,1.0
+A3,UNSW,63,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,30388,30388,0,1.0
+A3,UNSW,63,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,30388,30388,0,1.0
+A3,UNSW,63,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,30388,30388,0,1.0
+A3,UNSW,63,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,30388,30388,0,1.0
+A3,UNSW,63,positive packets,primary,30388,30388,0,1.0
+A3,UNSW,63,flags OR,primary,30388,30388,0,1.0
+A3,UNSW,63,nonTCP zeros,primary,30388,30388,0,1.0
+A3,UNSW,63,ICMP quotient,primary,30388,30388,0,1.0
+A3,UNSW,63,IN bytes >= packets,extended,30388,30388,0,1.0
+A3,UNSW,63,IN bytes <= packets * longest,extended,30388,30388,0,1.0
+A3,UNSW,63,IN bytes <= packets * max IP,extended,30388,30388,0,1.0
+A3,UNSW,63,IN duration <= flow,extended,30388,30388,0,1.0
+A3,UNSW,63,IN zero packet implies zero bytes,extended,30388,30388,0,1.0
+A3,UNSW,63,OUT bytes >= packets,extended,30388,30388,0,1.0
+A3,UNSW,63,OUT bytes >= packets * shortest,extended,30388,30386,2,0.9999341845465315
+A3,UNSW,63,OUT bytes <= packets * longest,extended,30388,30388,0,1.0
+A3,UNSW,63,OUT bytes >= packets * min IP,extended,30388,30386,2,0.9999341845465315
+A3,UNSW,63,OUT bytes <= packets * max IP,extended,30388,30388,0,1.0
+A3,UNSW,63,OUT duration <= flow,extended,30388,30388,0,1.0
+A3,UNSW,63,OUT zero packet implies zero bytes,extended,30388,30388,0,1.0
+A3,UNSW,63,all_primary,primary,30388,30388,0,1.0
+A3,UNSW,63,all_extended,extended,30388,30386,2,0.9999341845465315
+A3,CIC,63,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,46367,46367,0,1.0
+A3,CIC,63,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,46367,46367,0,1.0
+A3,CIC,63,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,46367,46367,0,1.0
+A3,CIC,63,MIN_TTL <= MAX_TTL,primary,46367,46367,0,1.0
+A3,CIC,63,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,46367,46367,0,1.0
+A3,CIC,63,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,46367,46367,0,1.0
+A3,CIC,63,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,46367,46367,0,1.0
+A3,CIC,63,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,46367,46367,0,1.0
+A3,CIC,63,positive packets,primary,46367,46367,0,1.0
+A3,CIC,63,flags OR,primary,46367,46367,0,1.0
+A3,CIC,63,nonTCP zeros,primary,46367,46367,0,1.0
+A3,CIC,63,ICMP quotient,primary,46367,46367,0,1.0
+A3,CIC,63,IN bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,63,IN bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,63,IN bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,63,IN duration <= flow,extended,46367,46354,13,0.9997196281838376
+A3,CIC,63,IN zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,63,OUT bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,63,OUT bytes >= packets * shortest,extended,46367,46367,0,1.0
+A3,CIC,63,OUT bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,63,OUT bytes >= packets * min IP,extended,46367,46367,0,1.0
+A3,CIC,63,OUT bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,63,OUT duration <= flow,extended,46367,46367,0,1.0
+A3,CIC,63,OUT zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,63,all_primary,primary,46367,46367,0,1.0
+A3,CIC,63,all_extended,extended,46367,46354,13,0.9997196281838376
+A3,ToN,63,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,13310,13310,0,1.0
+A3,ToN,63,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,13310,13310,0,1.0
+A3,ToN,63,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,13310,13310,0,1.0
+A3,ToN,63,MIN_TTL <= MAX_TTL,primary,13310,13310,0,1.0
+A3,ToN,63,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,13310,13310,0,1.0
+A3,ToN,63,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,13310,13310,0,1.0
+A3,ToN,63,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,13310,13310,0,1.0
+A3,ToN,63,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,13310,13310,0,1.0
+A3,ToN,63,positive packets,primary,13310,13310,0,1.0
+A3,ToN,63,flags OR,primary,13310,13310,0,1.0
+A3,ToN,63,nonTCP zeros,primary,13310,13310,0,1.0
+A3,ToN,63,ICMP quotient,primary,13310,13310,0,1.0
+A3,ToN,63,IN bytes >= packets,extended,13310,13310,0,1.0
+A3,ToN,63,IN bytes <= packets * longest,extended,13310,13310,0,1.0
+A3,ToN,63,IN bytes <= packets * max IP,extended,13310,13310,0,1.0
+A3,ToN,63,IN duration <= flow,extended,13310,13310,0,1.0
+A3,ToN,63,IN zero packet implies zero bytes,extended,13310,13310,0,1.0
+A3,ToN,63,OUT bytes >= packets,extended,13310,13310,0,1.0
+A3,ToN,63,OUT bytes >= packets * shortest,extended,13310,13309,1,0.9999248685199098
+A3,ToN,63,OUT bytes <= packets * longest,extended,13310,13310,0,1.0
+A3,ToN,63,OUT bytes >= packets * min IP,extended,13310,13309,1,0.9999248685199098
+A3,ToN,63,OUT bytes <= packets * max IP,extended,13310,13310,0,1.0
+A3,ToN,63,OUT duration <= flow,extended,13310,13310,0,1.0
+A3,ToN,63,OUT zero packet implies zero bytes,extended,13310,13310,0,1.0
+A3,ToN,63,all_primary,primary,13310,13310,0,1.0
+A3,ToN,63,all_extended,extended,13310,13309,1,0.9999248685199098
+A3,UNSW,64,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,30179,30179,0,1.0
+A3,UNSW,64,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,30179,30179,0,1.0
+A3,UNSW,64,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,30179,30179,0,1.0
+A3,UNSW,64,MIN_TTL <= MAX_TTL,primary,30179,30179,0,1.0
+A3,UNSW,64,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,30179,30179,0,1.0
+A3,UNSW,64,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,30179,30179,0,1.0
+A3,UNSW,64,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,30179,30179,0,1.0
+A3,UNSW,64,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,30179,30179,0,1.0
+A3,UNSW,64,positive packets,primary,30179,30179,0,1.0
+A3,UNSW,64,flags OR,primary,30179,30179,0,1.0
+A3,UNSW,64,nonTCP zeros,primary,30179,30179,0,1.0
+A3,UNSW,64,ICMP quotient,primary,30179,30179,0,1.0
+A3,UNSW,64,IN bytes >= packets,extended,30179,30179,0,1.0
+A3,UNSW,64,IN bytes <= packets * longest,extended,30179,30179,0,1.0
+A3,UNSW,64,IN bytes <= packets * max IP,extended,30179,30179,0,1.0
+A3,UNSW,64,IN duration <= flow,extended,30179,30179,0,1.0
+A3,UNSW,64,IN zero packet implies zero bytes,extended,30179,30179,0,1.0
+A3,UNSW,64,OUT bytes >= packets,extended,30179,30179,0,1.0
+A3,UNSW,64,OUT bytes >= packets * shortest,extended,30179,30178,1,0.9999668643758906
+A3,UNSW,64,OUT bytes <= packets * longest,extended,30179,30179,0,1.0
+A3,UNSW,64,OUT bytes >= packets * min IP,extended,30179,30178,1,0.9999668643758906
+A3,UNSW,64,OUT bytes <= packets * max IP,extended,30179,30179,0,1.0
+A3,UNSW,64,OUT duration <= flow,extended,30179,30179,0,1.0
+A3,UNSW,64,OUT zero packet implies zero bytes,extended,30179,30179,0,1.0
+A3,UNSW,64,all_primary,primary,30179,30179,0,1.0
+A3,UNSW,64,all_extended,extended,30179,30178,1,0.9999668643758906
+A3,CIC,64,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,46366,46366,0,1.0
+A3,CIC,64,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,46366,46366,0,1.0
+A3,CIC,64,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,46366,46366,0,1.0
+A3,CIC,64,MIN_TTL <= MAX_TTL,primary,46366,46366,0,1.0
+A3,CIC,64,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,46366,46366,0,1.0
+A3,CIC,64,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,46366,46366,0,1.0
+A3,CIC,64,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,46366,46366,0,1.0
+A3,CIC,64,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,46366,46366,0,1.0
+A3,CIC,64,positive packets,primary,46366,46366,0,1.0
+A3,CIC,64,flags OR,primary,46366,46366,0,1.0
+A3,CIC,64,nonTCP zeros,primary,46366,46366,0,1.0
+A3,CIC,64,ICMP quotient,primary,46366,46366,0,1.0
+A3,CIC,64,IN bytes >= packets,extended,46366,46366,0,1.0
+A3,CIC,64,IN bytes <= packets * longest,extended,46366,46366,0,1.0
+A3,CIC,64,IN bytes <= packets * max IP,extended,46366,46366,0,1.0
+A3,CIC,64,IN duration <= flow,extended,46366,46354,12,0.9997411896648406
+A3,CIC,64,IN zero packet implies zero bytes,extended,46366,46366,0,1.0
+A3,CIC,64,OUT bytes >= packets,extended,46366,46366,0,1.0
+A3,CIC,64,OUT bytes >= packets * shortest,extended,46366,46366,0,1.0
+A3,CIC,64,OUT bytes <= packets * longest,extended,46366,46366,0,1.0
+A3,CIC,64,OUT bytes >= packets * min IP,extended,46366,46366,0,1.0
+A3,CIC,64,OUT bytes <= packets * max IP,extended,46366,46366,0,1.0
+A3,CIC,64,OUT duration <= flow,extended,46366,46366,0,1.0
+A3,CIC,64,OUT zero packet implies zero bytes,extended,46366,46366,0,1.0
+A3,CIC,64,all_primary,primary,46366,46366,0,1.0
+A3,CIC,64,all_extended,extended,46366,46354,12,0.9997411896648406
+A3,ToN,64,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,13361,13361,0,1.0
+A3,ToN,64,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,13361,13361,0,1.0
+A3,ToN,64,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,13361,13361,0,1.0
+A3,ToN,64,MIN_TTL <= MAX_TTL,primary,13361,13361,0,1.0
+A3,ToN,64,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,13361,13361,0,1.0
+A3,ToN,64,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,13361,13361,0,1.0
+A3,ToN,64,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,13361,13361,0,1.0
+A3,ToN,64,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,13361,13361,0,1.0
+A3,ToN,64,positive packets,primary,13361,13361,0,1.0
+A3,ToN,64,flags OR,primary,13361,13361,0,1.0
+A3,ToN,64,nonTCP zeros,primary,13361,13361,0,1.0
+A3,ToN,64,ICMP quotient,primary,13361,13361,0,1.0
+A3,ToN,64,IN bytes >= packets,extended,13361,13361,0,1.0
+A3,ToN,64,IN bytes <= packets * longest,extended,13361,13361,0,1.0
+A3,ToN,64,IN bytes <= packets * max IP,extended,13361,13361,0,1.0
+A3,ToN,64,IN duration <= flow,extended,13361,13361,0,1.0
+A3,ToN,64,IN zero packet implies zero bytes,extended,13361,13361,0,1.0
+A3,ToN,64,OUT bytes >= packets,extended,13361,13361,0,1.0
+A3,ToN,64,OUT bytes >= packets * shortest,extended,13361,13360,1,0.9999251553027468
+A3,ToN,64,OUT bytes <= packets * longest,extended,13361,13361,0,1.0
+A3,ToN,64,OUT bytes >= packets * min IP,extended,13361,13360,1,0.9999251553027468
+A3,ToN,64,OUT bytes <= packets * max IP,extended,13361,13361,0,1.0
+A3,ToN,64,OUT duration <= flow,extended,13361,13361,0,1.0
+A3,ToN,64,OUT zero packet implies zero bytes,extended,13361,13361,0,1.0
+A3,ToN,64,all_primary,primary,13361,13361,0,1.0
+A3,ToN,64,all_extended,extended,13361,13360,1,0.9999251553027468
+A3,UNSW,65,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,30389,30389,0,1.0
+A3,UNSW,65,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,30389,30389,0,1.0
+A3,UNSW,65,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,30389,30389,0,1.0
+A3,UNSW,65,MIN_TTL <= MAX_TTL,primary,30389,30389,0,1.0
+A3,UNSW,65,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,30389,30389,0,1.0
+A3,UNSW,65,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,30389,30389,0,1.0
+A3,UNSW,65,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,30389,30389,0,1.0
+A3,UNSW,65,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,30389,30389,0,1.0
+A3,UNSW,65,positive packets,primary,30389,30389,0,1.0
+A3,UNSW,65,flags OR,primary,30389,30389,0,1.0
+A3,UNSW,65,nonTCP zeros,primary,30389,30389,0,1.0
+A3,UNSW,65,ICMP quotient,primary,30389,30389,0,1.0
+A3,UNSW,65,IN bytes >= packets,extended,30389,30389,0,1.0
+A3,UNSW,65,IN bytes <= packets * longest,extended,30389,30389,0,1.0
+A3,UNSW,65,IN bytes <= packets * max IP,extended,30389,30389,0,1.0
+A3,UNSW,65,IN duration <= flow,extended,30389,30389,0,1.0
+A3,UNSW,65,IN zero packet implies zero bytes,extended,30389,30389,0,1.0
+A3,UNSW,65,OUT bytes >= packets,extended,30389,30389,0,1.0
+A3,UNSW,65,OUT bytes >= packets * shortest,extended,30389,30388,1,0.9999670933561486
+A3,UNSW,65,OUT bytes <= packets * longest,extended,30389,30389,0,1.0
+A3,UNSW,65,OUT bytes >= packets * min IP,extended,30389,30388,1,0.9999670933561486
+A3,UNSW,65,OUT bytes <= packets * max IP,extended,30389,30389,0,1.0
+A3,UNSW,65,OUT duration <= flow,extended,30389,30389,0,1.0
+A3,UNSW,65,OUT zero packet implies zero bytes,extended,30389,30389,0,1.0
+A3,UNSW,65,all_primary,primary,30389,30389,0,1.0
+A3,UNSW,65,all_extended,extended,30389,30388,1,0.9999670933561486
+A3,CIC,65,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,46367,46367,0,1.0
+A3,CIC,65,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,46367,46367,0,1.0
+A3,CIC,65,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,46367,46367,0,1.0
+A3,CIC,65,MIN_TTL <= MAX_TTL,primary,46367,46367,0,1.0
+A3,CIC,65,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,46367,46367,0,1.0
+A3,CIC,65,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,46367,46367,0,1.0
+A3,CIC,65,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,46367,46367,0,1.0
+A3,CIC,65,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,46367,46367,0,1.0
+A3,CIC,65,positive packets,primary,46367,46367,0,1.0
+A3,CIC,65,flags OR,primary,46367,46367,0,1.0
+A3,CIC,65,nonTCP zeros,primary,46367,46367,0,1.0
+A3,CIC,65,ICMP quotient,primary,46367,46367,0,1.0
+A3,CIC,65,IN bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,65,IN bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,65,IN bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,65,IN duration <= flow,extended,46367,46348,19,0.9995902258071473
+A3,CIC,65,IN zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,65,OUT bytes >= packets,extended,46367,46367,0,1.0
+A3,CIC,65,OUT bytes >= packets * shortest,extended,46367,46367,0,1.0
+A3,CIC,65,OUT bytes <= packets * longest,extended,46367,46367,0,1.0
+A3,CIC,65,OUT bytes >= packets * min IP,extended,46367,46367,0,1.0
+A3,CIC,65,OUT bytes <= packets * max IP,extended,46367,46367,0,1.0
+A3,CIC,65,OUT duration <= flow,extended,46367,46367,0,1.0
+A3,CIC,65,OUT zero packet implies zero bytes,extended,46367,46367,0,1.0
+A3,CIC,65,all_primary,primary,46367,46367,0,1.0
+A3,CIC,65,all_extended,extended,46367,46348,19,0.9995902258071473
+A3,ToN,65,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,13363,13363,0,1.0
+A3,ToN,65,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,13363,13363,0,1.0
+A3,ToN,65,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,13363,13363,0,1.0
+A3,ToN,65,MIN_TTL <= MAX_TTL,primary,13363,13363,0,1.0
+A3,ToN,65,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,13363,13363,0,1.0
+A3,ToN,65,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,13363,13363,0,1.0
+A3,ToN,65,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,13363,13363,0,1.0
+A3,ToN,65,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,13363,13363,0,1.0
+A3,ToN,65,positive packets,primary,13363,13363,0,1.0
+A3,ToN,65,flags OR,primary,13363,13363,0,1.0
+A3,ToN,65,nonTCP zeros,primary,13363,13363,0,1.0
+A3,ToN,65,ICMP quotient,primary,13363,13363,0,1.0
+A3,ToN,65,IN bytes >= packets,extended,13363,13363,0,1.0
+A3,ToN,65,IN bytes <= packets * longest,extended,13363,13363,0,1.0
+A3,ToN,65,IN bytes <= packets * max IP,extended,13363,13363,0,1.0
+A3,ToN,65,IN duration <= flow,extended,13363,13363,0,1.0
+A3,ToN,65,IN zero packet implies zero bytes,extended,13363,13363,0,1.0
+A3,ToN,65,OUT bytes >= packets,extended,13363,13363,0,1.0
+A3,ToN,65,OUT bytes >= packets * shortest,extended,13363,13362,1,0.9999251665045275
+A3,ToN,65,OUT bytes <= packets * longest,extended,13363,13363,0,1.0
+A3,ToN,65,OUT bytes >= packets * min IP,extended,13363,13362,1,0.9999251665045275
+A3,ToN,65,OUT bytes <= packets * max IP,extended,13363,13363,0,1.0
+A3,ToN,65,OUT duration <= flow,extended,13363,13363,0,1.0
+A3,ToN,65,OUT zero packet implies zero bytes,extended,13363,13363,0,1.0
+A3,ToN,65,all_primary,primary,13363,13363,0,1.0
+A3,ToN,65,all_extended,extended,13363,13362,1,0.9999251665045275
+A4,ToN,66,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2490,2490,0,1.0
+A4,ToN,66,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2490,2490,0,1.0
+A4,ToN,66,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2490,2490,0,1.0
+A4,ToN,66,MIN_TTL <= MAX_TTL,primary,2490,2490,0,1.0
+A4,ToN,66,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2490,2490,0,1.0
+A4,ToN,66,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2490,2490,0,1.0
+A4,ToN,66,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2490,2490,0,1.0
+A4,ToN,66,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2490,2490,0,1.0
+A4,ToN,66,positive packets,primary,2490,2490,0,1.0
+A4,ToN,66,flags OR,primary,2490,2490,0,1.0
+A4,ToN,66,nonTCP zeros,primary,2490,2490,0,1.0
+A4,ToN,66,ICMP quotient,primary,2490,2490,0,1.0
+A4,ToN,66,IN bytes >= packets,extended,2490,2490,0,1.0
+A4,ToN,66,IN bytes <= packets * longest,extended,2490,2490,0,1.0
+A4,ToN,66,IN bytes <= packets * max IP,extended,2490,2490,0,1.0
+A4,ToN,66,IN duration <= flow,extended,2490,2490,0,1.0
+A4,ToN,66,IN zero packet implies zero bytes,extended,2490,2490,0,1.0
+A4,ToN,66,OUT bytes >= packets,extended,2490,2490,0,1.0
+A4,ToN,66,OUT bytes >= packets * shortest,extended,2490,2490,0,1.0
+A4,ToN,66,OUT bytes <= packets * longest,extended,2490,2490,0,1.0
+A4,ToN,66,OUT bytes >= packets * min IP,extended,2490,2490,0,1.0
+A4,ToN,66,OUT bytes <= packets * max IP,extended,2490,2490,0,1.0
+A4,ToN,66,OUT duration <= flow,extended,2490,2490,0,1.0
+A4,ToN,66,OUT zero packet implies zero bytes,extended,2490,2490,0,1.0
+A4,ToN,66,all_primary,primary,2490,2490,0,1.0
+A4,ToN,66,all_extended,extended,2490,2490,0,1.0
+A4,CIC,66,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27461,27461,0,1.0
+A4,CIC,66,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27461,27461,0,1.0
+A4,CIC,66,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27461,27461,0,1.0
+A4,CIC,66,MIN_TTL <= MAX_TTL,primary,27461,27461,0,1.0
+A4,CIC,66,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27461,27461,0,1.0
+A4,CIC,66,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27461,27461,0,1.0
+A4,CIC,66,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27461,27461,0,1.0
+A4,CIC,66,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27461,27461,0,1.0
+A4,CIC,66,positive packets,primary,27461,27461,0,1.0
+A4,CIC,66,flags OR,primary,27461,27461,0,1.0
+A4,CIC,66,nonTCP zeros,primary,27461,27461,0,1.0
+A4,CIC,66,ICMP quotient,primary,27461,27461,0,1.0
+A4,CIC,66,IN bytes >= packets,extended,27461,27461,0,1.0
+A4,CIC,66,IN bytes <= packets * longest,extended,27461,27461,0,1.0
+A4,CIC,66,IN bytes <= packets * max IP,extended,27461,27461,0,1.0
+A4,CIC,66,IN duration <= flow,extended,27461,27448,13,0.9995266013619315
+A4,CIC,66,IN zero packet implies zero bytes,extended,27461,27461,0,1.0
+A4,CIC,66,OUT bytes >= packets,extended,27461,27461,0,1.0
+A4,CIC,66,OUT bytes >= packets * shortest,extended,27461,27461,0,1.0
+A4,CIC,66,OUT bytes <= packets * longest,extended,27461,27461,0,1.0
+A4,CIC,66,OUT bytes >= packets * min IP,extended,27461,27461,0,1.0
+A4,CIC,66,OUT bytes <= packets * max IP,extended,27461,27461,0,1.0
+A4,CIC,66,OUT duration <= flow,extended,27461,27461,0,1.0
+A4,CIC,66,OUT zero packet implies zero bytes,extended,27461,27461,0,1.0
+A4,CIC,66,all_primary,primary,27461,27461,0,1.0
+A4,CIC,66,all_extended,extended,27461,27448,13,0.9995266013619315
+A4,ToN,67,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2497,2497,0,1.0
+A4,ToN,67,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2497,2497,0,1.0
+A4,ToN,67,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2497,2497,0,1.0
+A4,ToN,67,MIN_TTL <= MAX_TTL,primary,2497,2497,0,1.0
+A4,ToN,67,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2497,2497,0,1.0
+A4,ToN,67,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2497,2497,0,1.0
+A4,ToN,67,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2497,2497,0,1.0
+A4,ToN,67,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2497,2497,0,1.0
+A4,ToN,67,positive packets,primary,2497,2497,0,1.0
+A4,ToN,67,flags OR,primary,2497,2497,0,1.0
+A4,ToN,67,nonTCP zeros,primary,2497,2497,0,1.0
+A4,ToN,67,ICMP quotient,primary,2497,2497,0,1.0
+A4,ToN,67,IN bytes >= packets,extended,2497,2497,0,1.0
+A4,ToN,67,IN bytes <= packets * longest,extended,2497,2497,0,1.0
+A4,ToN,67,IN bytes <= packets * max IP,extended,2497,2497,0,1.0
+A4,ToN,67,IN duration <= flow,extended,2497,2497,0,1.0
+A4,ToN,67,IN zero packet implies zero bytes,extended,2497,2497,0,1.0
+A4,ToN,67,OUT bytes >= packets,extended,2497,2497,0,1.0
+A4,ToN,67,OUT bytes >= packets * shortest,extended,2497,2497,0,1.0
+A4,ToN,67,OUT bytes <= packets * longest,extended,2497,2497,0,1.0
+A4,ToN,67,OUT bytes >= packets * min IP,extended,2497,2497,0,1.0
+A4,ToN,67,OUT bytes <= packets * max IP,extended,2497,2497,0,1.0
+A4,ToN,67,OUT duration <= flow,extended,2497,2497,0,1.0
+A4,ToN,67,OUT zero packet implies zero bytes,extended,2497,2497,0,1.0
+A4,ToN,67,all_primary,primary,2497,2497,0,1.0
+A4,ToN,67,all_extended,extended,2497,2497,0,1.0
+A4,CIC,67,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27272,27272,0,1.0
+A4,CIC,67,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27272,27272,0,1.0
+A4,CIC,67,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27272,27272,0,1.0
+A4,CIC,67,MIN_TTL <= MAX_TTL,primary,27272,27272,0,1.0
+A4,CIC,67,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27272,27272,0,1.0
+A4,CIC,67,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27272,27272,0,1.0
+A4,CIC,67,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27272,27272,0,1.0
+A4,CIC,67,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27272,27272,0,1.0
+A4,CIC,67,positive packets,primary,27272,27272,0,1.0
+A4,CIC,67,flags OR,primary,27272,27272,0,1.0
+A4,CIC,67,nonTCP zeros,primary,27272,27272,0,1.0
+A4,CIC,67,ICMP quotient,primary,27272,27272,0,1.0
+A4,CIC,67,IN bytes >= packets,extended,27272,27272,0,1.0
+A4,CIC,67,IN bytes <= packets * longest,extended,27272,27272,0,1.0
+A4,CIC,67,IN bytes <= packets * max IP,extended,27272,27272,0,1.0
+A4,CIC,67,IN duration <= flow,extended,27272,27251,21,0.9992299794661191
+A4,CIC,67,IN zero packet implies zero bytes,extended,27272,27272,0,1.0
+A4,CIC,67,OUT bytes >= packets,extended,27272,27272,0,1.0
+A4,CIC,67,OUT bytes >= packets * shortest,extended,27272,27272,0,1.0
+A4,CIC,67,OUT bytes <= packets * longest,extended,27272,27272,0,1.0
+A4,CIC,67,OUT bytes >= packets * min IP,extended,27272,27272,0,1.0
+A4,CIC,67,OUT bytes <= packets * max IP,extended,27272,27272,0,1.0
+A4,CIC,67,OUT duration <= flow,extended,27272,27272,0,1.0
+A4,CIC,67,OUT zero packet implies zero bytes,extended,27272,27272,0,1.0
+A4,CIC,67,all_primary,primary,27272,27272,0,1.0
+A4,CIC,67,all_extended,extended,27272,27251,21,0.9992299794661191
+A4,ToN,68,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2526,2526,0,1.0
+A4,ToN,68,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2526,2526,0,1.0
+A4,ToN,68,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2526,2526,0,1.0
+A4,ToN,68,MIN_TTL <= MAX_TTL,primary,2526,2526,0,1.0
+A4,ToN,68,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2526,2526,0,1.0
+A4,ToN,68,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2526,2526,0,1.0
+A4,ToN,68,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2526,2526,0,1.0
+A4,ToN,68,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2526,2526,0,1.0
+A4,ToN,68,positive packets,primary,2526,2526,0,1.0
+A4,ToN,68,flags OR,primary,2526,2526,0,1.0
+A4,ToN,68,nonTCP zeros,primary,2526,2526,0,1.0
+A4,ToN,68,ICMP quotient,primary,2526,2526,0,1.0
+A4,ToN,68,IN bytes >= packets,extended,2526,2526,0,1.0
+A4,ToN,68,IN bytes <= packets * longest,extended,2526,2526,0,1.0
+A4,ToN,68,IN bytes <= packets * max IP,extended,2526,2526,0,1.0
+A4,ToN,68,IN duration <= flow,extended,2526,2526,0,1.0
+A4,ToN,68,IN zero packet implies zero bytes,extended,2526,2526,0,1.0
+A4,ToN,68,OUT bytes >= packets,extended,2526,2526,0,1.0
+A4,ToN,68,OUT bytes >= packets * shortest,extended,2526,2526,0,1.0
+A4,ToN,68,OUT bytes <= packets * longest,extended,2526,2526,0,1.0
+A4,ToN,68,OUT bytes >= packets * min IP,extended,2526,2526,0,1.0
+A4,ToN,68,OUT bytes <= packets * max IP,extended,2526,2526,0,1.0
+A4,ToN,68,OUT duration <= flow,extended,2526,2526,0,1.0
+A4,ToN,68,OUT zero packet implies zero bytes,extended,2526,2526,0,1.0
+A4,ToN,68,all_primary,primary,2526,2526,0,1.0
+A4,ToN,68,all_extended,extended,2526,2526,0,1.0
+A4,CIC,68,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27329,27329,0,1.0
+A4,CIC,68,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27329,27329,0,1.0
+A4,CIC,68,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27329,27329,0,1.0
+A4,CIC,68,MIN_TTL <= MAX_TTL,primary,27329,27329,0,1.0
+A4,CIC,68,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27329,27329,0,1.0
+A4,CIC,68,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27329,27329,0,1.0
+A4,CIC,68,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27329,27329,0,1.0
+A4,CIC,68,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27329,27329,0,1.0
+A4,CIC,68,positive packets,primary,27329,27329,0,1.0
+A4,CIC,68,flags OR,primary,27329,27329,0,1.0
+A4,CIC,68,nonTCP zeros,primary,27329,27329,0,1.0
+A4,CIC,68,ICMP quotient,primary,27329,27329,0,1.0
+A4,CIC,68,IN bytes >= packets,extended,27329,27329,0,1.0
+A4,CIC,68,IN bytes <= packets * longest,extended,27329,27329,0,1.0
+A4,CIC,68,IN bytes <= packets * max IP,extended,27329,27329,0,1.0
+A4,CIC,68,IN duration <= flow,extended,27329,27316,13,0.9995243148303999
+A4,CIC,68,IN zero packet implies zero bytes,extended,27329,27329,0,1.0
+A4,CIC,68,OUT bytes >= packets,extended,27329,27329,0,1.0
+A4,CIC,68,OUT bytes >= packets * shortest,extended,27329,27329,0,1.0
+A4,CIC,68,OUT bytes <= packets * longest,extended,27329,27329,0,1.0
+A4,CIC,68,OUT bytes >= packets * min IP,extended,27329,27329,0,1.0
+A4,CIC,68,OUT bytes <= packets * max IP,extended,27329,27329,0,1.0
+A4,CIC,68,OUT duration <= flow,extended,27329,27329,0,1.0
+A4,CIC,68,OUT zero packet implies zero bytes,extended,27329,27329,0,1.0
+A4,CIC,68,all_primary,primary,27329,27329,0,1.0
+A4,CIC,68,all_extended,extended,27329,27316,13,0.9995243148303999
+A4,ToN,69,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2465,2465,0,1.0
+A4,ToN,69,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2465,2465,0,1.0
+A4,ToN,69,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2465,2465,0,1.0
+A4,ToN,69,MIN_TTL <= MAX_TTL,primary,2465,2465,0,1.0
+A4,ToN,69,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2465,2465,0,1.0
+A4,ToN,69,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2465,2465,0,1.0
+A4,ToN,69,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2465,2465,0,1.0
+A4,ToN,69,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2465,2465,0,1.0
+A4,ToN,69,positive packets,primary,2465,2465,0,1.0
+A4,ToN,69,flags OR,primary,2465,2465,0,1.0
+A4,ToN,69,nonTCP zeros,primary,2465,2465,0,1.0
+A4,ToN,69,ICMP quotient,primary,2465,2465,0,1.0
+A4,ToN,69,IN bytes >= packets,extended,2465,2465,0,1.0
+A4,ToN,69,IN bytes <= packets * longest,extended,2465,2465,0,1.0
+A4,ToN,69,IN bytes <= packets * max IP,extended,2465,2465,0,1.0
+A4,ToN,69,IN duration <= flow,extended,2465,2465,0,1.0
+A4,ToN,69,IN zero packet implies zero bytes,extended,2465,2465,0,1.0
+A4,ToN,69,OUT bytes >= packets,extended,2465,2465,0,1.0
+A4,ToN,69,OUT bytes >= packets * shortest,extended,2465,2465,0,1.0
+A4,ToN,69,OUT bytes <= packets * longest,extended,2465,2465,0,1.0
+A4,ToN,69,OUT bytes >= packets * min IP,extended,2465,2465,0,1.0
+A4,ToN,69,OUT bytes <= packets * max IP,extended,2465,2465,0,1.0
+A4,ToN,69,OUT duration <= flow,extended,2465,2465,0,1.0
+A4,ToN,69,OUT zero packet implies zero bytes,extended,2465,2465,0,1.0
+A4,ToN,69,all_primary,primary,2465,2465,0,1.0
+A4,ToN,69,all_extended,extended,2465,2465,0,1.0
+A4,CIC,69,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27247,27247,0,1.0
+A4,CIC,69,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27247,27247,0,1.0
+A4,CIC,69,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27247,27247,0,1.0
+A4,CIC,69,MIN_TTL <= MAX_TTL,primary,27247,27247,0,1.0
+A4,CIC,69,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27247,27247,0,1.0
+A4,CIC,69,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27247,27247,0,1.0
+A4,CIC,69,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27247,27247,0,1.0
+A4,CIC,69,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27247,27247,0,1.0
+A4,CIC,69,positive packets,primary,27247,27247,0,1.0
+A4,CIC,69,flags OR,primary,27247,27247,0,1.0
+A4,CIC,69,nonTCP zeros,primary,27247,27247,0,1.0
+A4,CIC,69,ICMP quotient,primary,27247,27247,0,1.0
+A4,CIC,69,IN bytes >= packets,extended,27247,27247,0,1.0
+A4,CIC,69,IN bytes <= packets * longest,extended,27247,27247,0,1.0
+A4,CIC,69,IN bytes <= packets * max IP,extended,27247,27247,0,1.0
+A4,CIC,69,IN duration <= flow,extended,27247,27229,18,0.9993393768121261
+A4,CIC,69,IN zero packet implies zero bytes,extended,27247,27247,0,1.0
+A4,CIC,69,OUT bytes >= packets,extended,27247,27247,0,1.0
+A4,CIC,69,OUT bytes >= packets * shortest,extended,27247,27247,0,1.0
+A4,CIC,69,OUT bytes <= packets * longest,extended,27247,27247,0,1.0
+A4,CIC,69,OUT bytes >= packets * min IP,extended,27247,27247,0,1.0
+A4,CIC,69,OUT bytes <= packets * max IP,extended,27247,27247,0,1.0
+A4,CIC,69,OUT duration <= flow,extended,27247,27247,0,1.0
+A4,CIC,69,OUT zero packet implies zero bytes,extended,27247,27247,0,1.0
+A4,CIC,69,all_primary,primary,27247,27247,0,1.0
+A4,CIC,69,all_extended,extended,27247,27229,18,0.9993393768121261
+A4,ToN,70,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2440,2440,0,1.0
+A4,ToN,70,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2440,2440,0,1.0
+A4,ToN,70,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2440,2440,0,1.0
+A4,ToN,70,MIN_TTL <= MAX_TTL,primary,2440,2440,0,1.0
+A4,ToN,70,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2440,2440,0,1.0
+A4,ToN,70,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2440,2440,0,1.0
+A4,ToN,70,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2440,2440,0,1.0
+A4,ToN,70,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2440,2440,0,1.0
+A4,ToN,70,positive packets,primary,2440,2440,0,1.0
+A4,ToN,70,flags OR,primary,2440,2440,0,1.0
+A4,ToN,70,nonTCP zeros,primary,2440,2440,0,1.0
+A4,ToN,70,ICMP quotient,primary,2440,2440,0,1.0
+A4,ToN,70,IN bytes >= packets,extended,2440,2440,0,1.0
+A4,ToN,70,IN bytes <= packets * longest,extended,2440,2440,0,1.0
+A4,ToN,70,IN bytes <= packets * max IP,extended,2440,2440,0,1.0
+A4,ToN,70,IN duration <= flow,extended,2440,2440,0,1.0
+A4,ToN,70,IN zero packet implies zero bytes,extended,2440,2440,0,1.0
+A4,ToN,70,OUT bytes >= packets,extended,2440,2440,0,1.0
+A4,ToN,70,OUT bytes >= packets * shortest,extended,2440,2440,0,1.0
+A4,ToN,70,OUT bytes <= packets * longest,extended,2440,2440,0,1.0
+A4,ToN,70,OUT bytes >= packets * min IP,extended,2440,2440,0,1.0
+A4,ToN,70,OUT bytes <= packets * max IP,extended,2440,2440,0,1.0
+A4,ToN,70,OUT duration <= flow,extended,2440,2440,0,1.0
+A4,ToN,70,OUT zero packet implies zero bytes,extended,2440,2440,0,1.0
+A4,ToN,70,all_primary,primary,2440,2440,0,1.0
+A4,ToN,70,all_extended,extended,2440,2440,0,1.0
+A4,CIC,70,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27140,27140,0,1.0
+A4,CIC,70,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27140,27140,0,1.0
+A4,CIC,70,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27140,27140,0,1.0
+A4,CIC,70,MIN_TTL <= MAX_TTL,primary,27140,27140,0,1.0
+A4,CIC,70,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27140,27140,0,1.0
+A4,CIC,70,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27140,27140,0,1.0
+A4,CIC,70,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27140,27140,0,1.0
+A4,CIC,70,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27140,27140,0,1.0
+A4,CIC,70,positive packets,primary,27140,27140,0,1.0
+A4,CIC,70,flags OR,primary,27140,27140,0,1.0
+A4,CIC,70,nonTCP zeros,primary,27140,27140,0,1.0
+A4,CIC,70,ICMP quotient,primary,27140,27140,0,1.0
+A4,CIC,70,IN bytes >= packets,extended,27140,27140,0,1.0
+A4,CIC,70,IN bytes <= packets * longest,extended,27140,27140,0,1.0
+A4,CIC,70,IN bytes <= packets * max IP,extended,27140,27140,0,1.0
+A4,CIC,70,IN duration <= flow,extended,27140,27119,21,0.9992262343404569
+A4,CIC,70,IN zero packet implies zero bytes,extended,27140,27140,0,1.0
+A4,CIC,70,OUT bytes >= packets,extended,27140,27140,0,1.0
+A4,CIC,70,OUT bytes >= packets * shortest,extended,27140,27140,0,1.0
+A4,CIC,70,OUT bytes <= packets * longest,extended,27140,27140,0,1.0
+A4,CIC,70,OUT bytes >= packets * min IP,extended,27140,27140,0,1.0
+A4,CIC,70,OUT bytes <= packets * max IP,extended,27140,27140,0,1.0
+A4,CIC,70,OUT duration <= flow,extended,27140,27140,0,1.0
+A4,CIC,70,OUT zero packet implies zero bytes,extended,27140,27140,0,1.0
+A4,CIC,70,all_primary,primary,27140,27140,0,1.0
+A4,CIC,70,all_extended,extended,27140,27119,21,0.9992262343404569
+A4,ToN,71,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2517,2517,0,1.0
+A4,ToN,71,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2517,2517,0,1.0
+A4,ToN,71,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2517,2517,0,1.0
+A4,ToN,71,MIN_TTL <= MAX_TTL,primary,2517,2517,0,1.0
+A4,ToN,71,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2517,2517,0,1.0
+A4,ToN,71,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2517,2517,0,1.0
+A4,ToN,71,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2517,2517,0,1.0
+A4,ToN,71,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2517,2517,0,1.0
+A4,ToN,71,positive packets,primary,2517,2517,0,1.0
+A4,ToN,71,flags OR,primary,2517,2517,0,1.0
+A4,ToN,71,nonTCP zeros,primary,2517,2517,0,1.0
+A4,ToN,71,ICMP quotient,primary,2517,2517,0,1.0
+A4,ToN,71,IN bytes >= packets,extended,2517,2517,0,1.0
+A4,ToN,71,IN bytes <= packets * longest,extended,2517,2517,0,1.0
+A4,ToN,71,IN bytes <= packets * max IP,extended,2517,2517,0,1.0
+A4,ToN,71,IN duration <= flow,extended,2517,2517,0,1.0
+A4,ToN,71,IN zero packet implies zero bytes,extended,2517,2517,0,1.0
+A4,ToN,71,OUT bytes >= packets,extended,2517,2517,0,1.0
+A4,ToN,71,OUT bytes >= packets * shortest,extended,2517,2517,0,1.0
+A4,ToN,71,OUT bytes <= packets * longest,extended,2517,2517,0,1.0
+A4,ToN,71,OUT bytes >= packets * min IP,extended,2517,2517,0,1.0
+A4,ToN,71,OUT bytes <= packets * max IP,extended,2517,2517,0,1.0
+A4,ToN,71,OUT duration <= flow,extended,2517,2517,0,1.0
+A4,ToN,71,OUT zero packet implies zero bytes,extended,2517,2517,0,1.0
+A4,ToN,71,all_primary,primary,2517,2517,0,1.0
+A4,ToN,71,all_extended,extended,2517,2517,0,1.0
+A4,CIC,71,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27225,27225,0,1.0
+A4,CIC,71,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27225,27225,0,1.0
+A4,CIC,71,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27225,27225,0,1.0
+A4,CIC,71,MIN_TTL <= MAX_TTL,primary,27225,27225,0,1.0
+A4,CIC,71,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27225,27225,0,1.0
+A4,CIC,71,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27225,27225,0,1.0
+A4,CIC,71,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27225,27225,0,1.0
+A4,CIC,71,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27225,27225,0,1.0
+A4,CIC,71,positive packets,primary,27225,27225,0,1.0
+A4,CIC,71,flags OR,primary,27225,27225,0,1.0
+A4,CIC,71,nonTCP zeros,primary,27225,27225,0,1.0
+A4,CIC,71,ICMP quotient,primary,27225,27225,0,1.0
+A4,CIC,71,IN bytes >= packets,extended,27225,27225,0,1.0
+A4,CIC,71,IN bytes <= packets * longest,extended,27225,27225,0,1.0
+A4,CIC,71,IN bytes <= packets * max IP,extended,27225,27225,0,1.0
+A4,CIC,71,IN duration <= flow,extended,27225,27211,14,0.999485766758494
+A4,CIC,71,IN zero packet implies zero bytes,extended,27225,27225,0,1.0
+A4,CIC,71,OUT bytes >= packets,extended,27225,27225,0,1.0
+A4,CIC,71,OUT bytes >= packets * shortest,extended,27225,27225,0,1.0
+A4,CIC,71,OUT bytes <= packets * longest,extended,27225,27225,0,1.0
+A4,CIC,71,OUT bytes >= packets * min IP,extended,27225,27225,0,1.0
+A4,CIC,71,OUT bytes <= packets * max IP,extended,27225,27225,0,1.0
+A4,CIC,71,OUT duration <= flow,extended,27225,27225,0,1.0
+A4,CIC,71,OUT zero packet implies zero bytes,extended,27225,27225,0,1.0
+A4,CIC,71,all_primary,primary,27225,27225,0,1.0
+A4,CIC,71,all_extended,extended,27225,27211,14,0.999485766758494
+A4,ToN,72,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2533,2533,0,1.0
+A4,ToN,72,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2533,2533,0,1.0
+A4,ToN,72,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2533,2533,0,1.0
+A4,ToN,72,MIN_TTL <= MAX_TTL,primary,2533,2533,0,1.0
+A4,ToN,72,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2533,2533,0,1.0
+A4,ToN,72,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2533,2533,0,1.0
+A4,ToN,72,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2533,2533,0,1.0
+A4,ToN,72,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2533,2533,0,1.0
+A4,ToN,72,positive packets,primary,2533,2533,0,1.0
+A4,ToN,72,flags OR,primary,2533,2533,0,1.0
+A4,ToN,72,nonTCP zeros,primary,2533,2533,0,1.0
+A4,ToN,72,ICMP quotient,primary,2533,2533,0,1.0
+A4,ToN,72,IN bytes >= packets,extended,2533,2533,0,1.0
+A4,ToN,72,IN bytes <= packets * longest,extended,2533,2533,0,1.0
+A4,ToN,72,IN bytes <= packets * max IP,extended,2533,2533,0,1.0
+A4,ToN,72,IN duration <= flow,extended,2533,2533,0,1.0
+A4,ToN,72,IN zero packet implies zero bytes,extended,2533,2533,0,1.0
+A4,ToN,72,OUT bytes >= packets,extended,2533,2533,0,1.0
+A4,ToN,72,OUT bytes >= packets * shortest,extended,2533,2533,0,1.0
+A4,ToN,72,OUT bytes <= packets * longest,extended,2533,2533,0,1.0
+A4,ToN,72,OUT bytes >= packets * min IP,extended,2533,2533,0,1.0
+A4,ToN,72,OUT bytes <= packets * max IP,extended,2533,2533,0,1.0
+A4,ToN,72,OUT duration <= flow,extended,2533,2533,0,1.0
+A4,ToN,72,OUT zero packet implies zero bytes,extended,2533,2533,0,1.0
+A4,ToN,72,all_primary,primary,2533,2533,0,1.0
+A4,ToN,72,all_extended,extended,2533,2533,0,1.0
+A4,CIC,72,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,26982,26982,0,1.0
+A4,CIC,72,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,26982,26982,0,1.0
+A4,CIC,72,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,26982,26982,0,1.0
+A4,CIC,72,MIN_TTL <= MAX_TTL,primary,26982,26982,0,1.0
+A4,CIC,72,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,26982,26982,0,1.0
+A4,CIC,72,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,26982,26982,0,1.0
+A4,CIC,72,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,26982,26982,0,1.0
+A4,CIC,72,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,26982,26982,0,1.0
+A4,CIC,72,positive packets,primary,26982,26982,0,1.0
+A4,CIC,72,flags OR,primary,26982,26982,0,1.0
+A4,CIC,72,nonTCP zeros,primary,26982,26982,0,1.0
+A4,CIC,72,ICMP quotient,primary,26982,26982,0,1.0
+A4,CIC,72,IN bytes >= packets,extended,26982,26982,0,1.0
+A4,CIC,72,IN bytes <= packets * longest,extended,26982,26982,0,1.0
+A4,CIC,72,IN bytes <= packets * max IP,extended,26982,26982,0,1.0
+A4,CIC,72,IN duration <= flow,extended,26982,26962,20,0.999258765102661
+A4,CIC,72,IN zero packet implies zero bytes,extended,26982,26982,0,1.0
+A4,CIC,72,OUT bytes >= packets,extended,26982,26982,0,1.0
+A4,CIC,72,OUT bytes >= packets * shortest,extended,26982,26982,0,1.0
+A4,CIC,72,OUT bytes <= packets * longest,extended,26982,26982,0,1.0
+A4,CIC,72,OUT bytes >= packets * min IP,extended,26982,26982,0,1.0
+A4,CIC,72,OUT bytes <= packets * max IP,extended,26982,26982,0,1.0
+A4,CIC,72,OUT duration <= flow,extended,26982,26982,0,1.0
+A4,CIC,72,OUT zero packet implies zero bytes,extended,26982,26982,0,1.0
+A4,CIC,72,all_primary,primary,26982,26982,0,1.0
+A4,CIC,72,all_extended,extended,26982,26962,20,0.999258765102661
+A4,ToN,73,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2515,2515,0,1.0
+A4,ToN,73,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2515,2515,0,1.0
+A4,ToN,73,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2515,2515,0,1.0
+A4,ToN,73,MIN_TTL <= MAX_TTL,primary,2515,2515,0,1.0
+A4,ToN,73,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2515,2515,0,1.0
+A4,ToN,73,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2515,2515,0,1.0
+A4,ToN,73,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2515,2515,0,1.0
+A4,ToN,73,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2515,2515,0,1.0
+A4,ToN,73,positive packets,primary,2515,2515,0,1.0
+A4,ToN,73,flags OR,primary,2515,2515,0,1.0
+A4,ToN,73,nonTCP zeros,primary,2515,2515,0,1.0
+A4,ToN,73,ICMP quotient,primary,2515,2515,0,1.0
+A4,ToN,73,IN bytes >= packets,extended,2515,2515,0,1.0
+A4,ToN,73,IN bytes <= packets * longest,extended,2515,2515,0,1.0
+A4,ToN,73,IN bytes <= packets * max IP,extended,2515,2515,0,1.0
+A4,ToN,73,IN duration <= flow,extended,2515,2515,0,1.0
+A4,ToN,73,IN zero packet implies zero bytes,extended,2515,2515,0,1.0
+A4,ToN,73,OUT bytes >= packets,extended,2515,2515,0,1.0
+A4,ToN,73,OUT bytes >= packets * shortest,extended,2515,2515,0,1.0
+A4,ToN,73,OUT bytes <= packets * longest,extended,2515,2515,0,1.0
+A4,ToN,73,OUT bytes >= packets * min IP,extended,2515,2515,0,1.0
+A4,ToN,73,OUT bytes <= packets * max IP,extended,2515,2515,0,1.0
+A4,ToN,73,OUT duration <= flow,extended,2515,2515,0,1.0
+A4,ToN,73,OUT zero packet implies zero bytes,extended,2515,2515,0,1.0
+A4,ToN,73,all_primary,primary,2515,2515,0,1.0
+A4,ToN,73,all_extended,extended,2515,2515,0,1.0
+A4,CIC,73,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27527,27527,0,1.0
+A4,CIC,73,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27527,27527,0,1.0
+A4,CIC,73,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27527,27527,0,1.0
+A4,CIC,73,MIN_TTL <= MAX_TTL,primary,27527,27527,0,1.0
+A4,CIC,73,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27527,27527,0,1.0
+A4,CIC,73,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27527,27527,0,1.0
+A4,CIC,73,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27527,27527,0,1.0
+A4,CIC,73,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27527,27527,0,1.0
+A4,CIC,73,positive packets,primary,27527,27527,0,1.0
+A4,CIC,73,flags OR,primary,27527,27527,0,1.0
+A4,CIC,73,nonTCP zeros,primary,27527,27527,0,1.0
+A4,CIC,73,ICMP quotient,primary,27527,27527,0,1.0
+A4,CIC,73,IN bytes >= packets,extended,27527,27527,0,1.0
+A4,CIC,73,IN bytes <= packets * longest,extended,27527,27527,0,1.0
+A4,CIC,73,IN bytes <= packets * max IP,extended,27527,27527,0,1.0
+A4,CIC,73,IN duration <= flow,extended,27527,27515,12,0.9995640643731609
+A4,CIC,73,IN zero packet implies zero bytes,extended,27527,27527,0,1.0
+A4,CIC,73,OUT bytes >= packets,extended,27527,27527,0,1.0
+A4,CIC,73,OUT bytes >= packets * shortest,extended,27527,27527,0,1.0
+A4,CIC,73,OUT bytes <= packets * longest,extended,27527,27527,0,1.0
+A4,CIC,73,OUT bytes >= packets * min IP,extended,27527,27527,0,1.0
+A4,CIC,73,OUT bytes <= packets * max IP,extended,27527,27527,0,1.0
+A4,CIC,73,OUT duration <= flow,extended,27527,27527,0,1.0
+A4,CIC,73,OUT zero packet implies zero bytes,extended,27527,27527,0,1.0
+A4,CIC,73,all_primary,primary,27527,27527,0,1.0
+A4,CIC,73,all_extended,extended,27527,27515,12,0.9995640643731609
+A4,ToN,74,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2572,2572,0,1.0
+A4,ToN,74,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2572,2572,0,1.0
+A4,ToN,74,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2572,2572,0,1.0
+A4,ToN,74,MIN_TTL <= MAX_TTL,primary,2572,2572,0,1.0
+A4,ToN,74,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2572,2572,0,1.0
+A4,ToN,74,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2572,2572,0,1.0
+A4,ToN,74,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2572,2572,0,1.0
+A4,ToN,74,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2572,2572,0,1.0
+A4,ToN,74,positive packets,primary,2572,2572,0,1.0
+A4,ToN,74,flags OR,primary,2572,2572,0,1.0
+A4,ToN,74,nonTCP zeros,primary,2572,2572,0,1.0
+A4,ToN,74,ICMP quotient,primary,2572,2572,0,1.0
+A4,ToN,74,IN bytes >= packets,extended,2572,2572,0,1.0
+A4,ToN,74,IN bytes <= packets * longest,extended,2572,2572,0,1.0
+A4,ToN,74,IN bytes <= packets * max IP,extended,2572,2572,0,1.0
+A4,ToN,74,IN duration <= flow,extended,2572,2572,0,1.0
+A4,ToN,74,IN zero packet implies zero bytes,extended,2572,2572,0,1.0
+A4,ToN,74,OUT bytes >= packets,extended,2572,2572,0,1.0
+A4,ToN,74,OUT bytes >= packets * shortest,extended,2572,2572,0,1.0
+A4,ToN,74,OUT bytes <= packets * longest,extended,2572,2572,0,1.0
+A4,ToN,74,OUT bytes >= packets * min IP,extended,2572,2572,0,1.0
+A4,ToN,74,OUT bytes <= packets * max IP,extended,2572,2572,0,1.0
+A4,ToN,74,OUT duration <= flow,extended,2572,2572,0,1.0
+A4,ToN,74,OUT zero packet implies zero bytes,extended,2572,2572,0,1.0
+A4,ToN,74,all_primary,primary,2572,2572,0,1.0
+A4,ToN,74,all_extended,extended,2572,2572,0,1.0
+A4,CIC,74,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27436,27436,0,1.0
+A4,CIC,74,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27436,27436,0,1.0
+A4,CIC,74,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27436,27436,0,1.0
+A4,CIC,74,MIN_TTL <= MAX_TTL,primary,27436,27436,0,1.0
+A4,CIC,74,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27436,27436,0,1.0
+A4,CIC,74,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27436,27436,0,1.0
+A4,CIC,74,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27436,27436,0,1.0
+A4,CIC,74,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27436,27436,0,1.0
+A4,CIC,74,positive packets,primary,27436,27436,0,1.0
+A4,CIC,74,flags OR,primary,27436,27436,0,1.0
+A4,CIC,74,nonTCP zeros,primary,27436,27436,0,1.0
+A4,CIC,74,ICMP quotient,primary,27436,27436,0,1.0
+A4,CIC,74,IN bytes >= packets,extended,27436,27436,0,1.0
+A4,CIC,74,IN bytes <= packets * longest,extended,27436,27436,0,1.0
+A4,CIC,74,IN bytes <= packets * max IP,extended,27436,27436,0,1.0
+A4,CIC,74,IN duration <= flow,extended,27436,27422,14,0.9994897215337513
+A4,CIC,74,IN zero packet implies zero bytes,extended,27436,27436,0,1.0
+A4,CIC,74,OUT bytes >= packets,extended,27436,27436,0,1.0
+A4,CIC,74,OUT bytes >= packets * shortest,extended,27436,27436,0,1.0
+A4,CIC,74,OUT bytes <= packets * longest,extended,27436,27436,0,1.0
+A4,CIC,74,OUT bytes >= packets * min IP,extended,27436,27436,0,1.0
+A4,CIC,74,OUT bytes <= packets * max IP,extended,27436,27436,0,1.0
+A4,CIC,74,OUT duration <= flow,extended,27436,27436,0,1.0
+A4,CIC,74,OUT zero packet implies zero bytes,extended,27436,27436,0,1.0
+A4,CIC,74,all_primary,primary,27436,27436,0,1.0
+A4,CIC,74,all_extended,extended,27436,27422,14,0.9994897215337513
+A4,ToN,75,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2488,2488,0,1.0
+A4,ToN,75,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2488,2488,0,1.0
+A4,ToN,75,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2488,2488,0,1.0
+A4,ToN,75,MIN_TTL <= MAX_TTL,primary,2488,2488,0,1.0
+A4,ToN,75,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2488,2488,0,1.0
+A4,ToN,75,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2488,2488,0,1.0
+A4,ToN,75,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2488,2488,0,1.0
+A4,ToN,75,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2488,2488,0,1.0
+A4,ToN,75,positive packets,primary,2488,2488,0,1.0
+A4,ToN,75,flags OR,primary,2488,2488,0,1.0
+A4,ToN,75,nonTCP zeros,primary,2488,2488,0,1.0
+A4,ToN,75,ICMP quotient,primary,2488,2488,0,1.0
+A4,ToN,75,IN bytes >= packets,extended,2488,2488,0,1.0
+A4,ToN,75,IN bytes <= packets * longest,extended,2488,2488,0,1.0
+A4,ToN,75,IN bytes <= packets * max IP,extended,2488,2488,0,1.0
+A4,ToN,75,IN duration <= flow,extended,2488,2488,0,1.0
+A4,ToN,75,IN zero packet implies zero bytes,extended,2488,2488,0,1.0
+A4,ToN,75,OUT bytes >= packets,extended,2488,2488,0,1.0
+A4,ToN,75,OUT bytes >= packets * shortest,extended,2488,2488,0,1.0
+A4,ToN,75,OUT bytes <= packets * longest,extended,2488,2488,0,1.0
+A4,ToN,75,OUT bytes >= packets * min IP,extended,2488,2488,0,1.0
+A4,ToN,75,OUT bytes <= packets * max IP,extended,2488,2488,0,1.0
+A4,ToN,75,OUT duration <= flow,extended,2488,2488,0,1.0
+A4,ToN,75,OUT zero packet implies zero bytes,extended,2488,2488,0,1.0
+A4,ToN,75,all_primary,primary,2488,2488,0,1.0
+A4,ToN,75,all_extended,extended,2488,2488,0,1.0
+A4,CIC,75,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27345,27345,0,1.0
+A4,CIC,75,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27345,27345,0,1.0
+A4,CIC,75,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27345,27345,0,1.0
+A4,CIC,75,MIN_TTL <= MAX_TTL,primary,27345,27345,0,1.0
+A4,CIC,75,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27345,27345,0,1.0
+A4,CIC,75,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27345,27345,0,1.0
+A4,CIC,75,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27345,27345,0,1.0
+A4,CIC,75,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27345,27345,0,1.0
+A4,CIC,75,positive packets,primary,27345,27345,0,1.0
+A4,CIC,75,flags OR,primary,27345,27345,0,1.0
+A4,CIC,75,nonTCP zeros,primary,27345,27345,0,1.0
+A4,CIC,75,ICMP quotient,primary,27345,27345,0,1.0
+A4,CIC,75,IN bytes >= packets,extended,27345,27345,0,1.0
+A4,CIC,75,IN bytes <= packets * longest,extended,27345,27345,0,1.0
+A4,CIC,75,IN bytes <= packets * max IP,extended,27345,27345,0,1.0
+A4,CIC,75,IN duration <= flow,extended,27345,27327,18,0.9993417443773999
+A4,CIC,75,IN zero packet implies zero bytes,extended,27345,27345,0,1.0
+A4,CIC,75,OUT bytes >= packets,extended,27345,27345,0,1.0
+A4,CIC,75,OUT bytes >= packets * shortest,extended,27345,27345,0,1.0
+A4,CIC,75,OUT bytes <= packets * longest,extended,27345,27345,0,1.0
+A4,CIC,75,OUT bytes >= packets * min IP,extended,27345,27345,0,1.0
+A4,CIC,75,OUT bytes <= packets * max IP,extended,27345,27345,0,1.0
+A4,CIC,75,OUT duration <= flow,extended,27345,27345,0,1.0
+A4,CIC,75,OUT zero packet implies zero bytes,extended,27345,27345,0,1.0
+A4,CIC,75,all_primary,primary,27345,27345,0,1.0
+A4,CIC,75,all_extended,extended,27345,27327,18,0.9993417443773999
+A4,ToN,76,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2446,2446,0,1.0
+A4,ToN,76,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2446,2446,0,1.0
+A4,ToN,76,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2446,2446,0,1.0
+A4,ToN,76,MIN_TTL <= MAX_TTL,primary,2446,2446,0,1.0
+A4,ToN,76,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2446,2446,0,1.0
+A4,ToN,76,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2446,2446,0,1.0
+A4,ToN,76,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2446,2446,0,1.0
+A4,ToN,76,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2446,2446,0,1.0
+A4,ToN,76,positive packets,primary,2446,2446,0,1.0
+A4,ToN,76,flags OR,primary,2446,2446,0,1.0
+A4,ToN,76,nonTCP zeros,primary,2446,2446,0,1.0
+A4,ToN,76,ICMP quotient,primary,2446,2446,0,1.0
+A4,ToN,76,IN bytes >= packets,extended,2446,2446,0,1.0
+A4,ToN,76,IN bytes <= packets * longest,extended,2446,2446,0,1.0
+A4,ToN,76,IN bytes <= packets * max IP,extended,2446,2446,0,1.0
+A4,ToN,76,IN duration <= flow,extended,2446,2446,0,1.0
+A4,ToN,76,IN zero packet implies zero bytes,extended,2446,2446,0,1.0
+A4,ToN,76,OUT bytes >= packets,extended,2446,2446,0,1.0
+A4,ToN,76,OUT bytes >= packets * shortest,extended,2446,2446,0,1.0
+A4,ToN,76,OUT bytes <= packets * longest,extended,2446,2446,0,1.0
+A4,ToN,76,OUT bytes >= packets * min IP,extended,2446,2446,0,1.0
+A4,ToN,76,OUT bytes <= packets * max IP,extended,2446,2446,0,1.0
+A4,ToN,76,OUT duration <= flow,extended,2446,2446,0,1.0
+A4,ToN,76,OUT zero packet implies zero bytes,extended,2446,2446,0,1.0
+A4,ToN,76,all_primary,primary,2446,2446,0,1.0
+A4,ToN,76,all_extended,extended,2446,2446,0,1.0
+A4,CIC,76,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27487,27487,0,1.0
+A4,CIC,76,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27487,27487,0,1.0
+A4,CIC,76,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27487,27487,0,1.0
+A4,CIC,76,MIN_TTL <= MAX_TTL,primary,27487,27487,0,1.0
+A4,CIC,76,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27487,27487,0,1.0
+A4,CIC,76,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27487,27487,0,1.0
+A4,CIC,76,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27487,27487,0,1.0
+A4,CIC,76,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27487,27487,0,1.0
+A4,CIC,76,positive packets,primary,27487,27487,0,1.0
+A4,CIC,76,flags OR,primary,27487,27487,0,1.0
+A4,CIC,76,nonTCP zeros,primary,27487,27487,0,1.0
+A4,CIC,76,ICMP quotient,primary,27487,27487,0,1.0
+A4,CIC,76,IN bytes >= packets,extended,27487,27487,0,1.0
+A4,CIC,76,IN bytes <= packets * longest,extended,27487,27487,0,1.0
+A4,CIC,76,IN bytes <= packets * max IP,extended,27487,27487,0,1.0
+A4,CIC,76,IN duration <= flow,extended,27487,27467,20,0.9992723833084731
+A4,CIC,76,IN zero packet implies zero bytes,extended,27487,27487,0,1.0
+A4,CIC,76,OUT bytes >= packets,extended,27487,27487,0,1.0
+A4,CIC,76,OUT bytes >= packets * shortest,extended,27487,27487,0,1.0
+A4,CIC,76,OUT bytes <= packets * longest,extended,27487,27487,0,1.0
+A4,CIC,76,OUT bytes >= packets * min IP,extended,27487,27487,0,1.0
+A4,CIC,76,OUT bytes <= packets * max IP,extended,27487,27487,0,1.0
+A4,CIC,76,OUT duration <= flow,extended,27487,27487,0,1.0
+A4,CIC,76,OUT zero packet implies zero bytes,extended,27487,27487,0,1.0
+A4,CIC,76,all_primary,primary,27487,27487,0,1.0
+A4,CIC,76,all_extended,extended,27487,27467,20,0.9992723833084731
+A4,ToN,77,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2504,2504,0,1.0
+A4,ToN,77,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2504,2504,0,1.0
+A4,ToN,77,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2504,2504,0,1.0
+A4,ToN,77,MIN_TTL <= MAX_TTL,primary,2504,2504,0,1.0
+A4,ToN,77,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2504,2504,0,1.0
+A4,ToN,77,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2504,2504,0,1.0
+A4,ToN,77,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2504,2504,0,1.0
+A4,ToN,77,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2504,2504,0,1.0
+A4,ToN,77,positive packets,primary,2504,2504,0,1.0
+A4,ToN,77,flags OR,primary,2504,2504,0,1.0
+A4,ToN,77,nonTCP zeros,primary,2504,2504,0,1.0
+A4,ToN,77,ICMP quotient,primary,2504,2504,0,1.0
+A4,ToN,77,IN bytes >= packets,extended,2504,2504,0,1.0
+A4,ToN,77,IN bytes <= packets * longest,extended,2504,2504,0,1.0
+A4,ToN,77,IN bytes <= packets * max IP,extended,2504,2504,0,1.0
+A4,ToN,77,IN duration <= flow,extended,2504,2504,0,1.0
+A4,ToN,77,IN zero packet implies zero bytes,extended,2504,2504,0,1.0
+A4,ToN,77,OUT bytes >= packets,extended,2504,2504,0,1.0
+A4,ToN,77,OUT bytes >= packets * shortest,extended,2504,2504,0,1.0
+A4,ToN,77,OUT bytes <= packets * longest,extended,2504,2504,0,1.0
+A4,ToN,77,OUT bytes >= packets * min IP,extended,2504,2504,0,1.0
+A4,ToN,77,OUT bytes <= packets * max IP,extended,2504,2504,0,1.0
+A4,ToN,77,OUT duration <= flow,extended,2504,2504,0,1.0
+A4,ToN,77,OUT zero packet implies zero bytes,extended,2504,2504,0,1.0
+A4,ToN,77,all_primary,primary,2504,2504,0,1.0
+A4,ToN,77,all_extended,extended,2504,2504,0,1.0
+A4,CIC,77,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27075,27075,0,1.0
+A4,CIC,77,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27075,27075,0,1.0
+A4,CIC,77,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27075,27075,0,1.0
+A4,CIC,77,MIN_TTL <= MAX_TTL,primary,27075,27075,0,1.0
+A4,CIC,77,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27075,27075,0,1.0
+A4,CIC,77,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27075,27075,0,1.0
+A4,CIC,77,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27075,27075,0,1.0
+A4,CIC,77,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27075,27075,0,1.0
+A4,CIC,77,positive packets,primary,27075,27075,0,1.0
+A4,CIC,77,flags OR,primary,27075,27075,0,1.0
+A4,CIC,77,nonTCP zeros,primary,27075,27075,0,1.0
+A4,CIC,77,ICMP quotient,primary,27075,27075,0,1.0
+A4,CIC,77,IN bytes >= packets,extended,27075,27075,0,1.0
+A4,CIC,77,IN bytes <= packets * longest,extended,27075,27075,0,1.0
+A4,CIC,77,IN bytes <= packets * max IP,extended,27075,27075,0,1.0
+A4,CIC,77,IN duration <= flow,extended,27075,27062,13,0.9995198522622345
+A4,CIC,77,IN zero packet implies zero bytes,extended,27075,27075,0,1.0
+A4,CIC,77,OUT bytes >= packets,extended,27075,27075,0,1.0
+A4,CIC,77,OUT bytes >= packets * shortest,extended,27075,27075,0,1.0
+A4,CIC,77,OUT bytes <= packets * longest,extended,27075,27075,0,1.0
+A4,CIC,77,OUT bytes >= packets * min IP,extended,27075,27075,0,1.0
+A4,CIC,77,OUT bytes <= packets * max IP,extended,27075,27075,0,1.0
+A4,CIC,77,OUT duration <= flow,extended,27075,27075,0,1.0
+A4,CIC,77,OUT zero packet implies zero bytes,extended,27075,27075,0,1.0
+A4,CIC,77,all_primary,primary,27075,27075,0,1.0
+A4,CIC,77,all_extended,extended,27075,27062,13,0.9995198522622345
+A4,ToN,78,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2565,2565,0,1.0
+A4,ToN,78,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2565,2565,0,1.0
+A4,ToN,78,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2565,2565,0,1.0
+A4,ToN,78,MIN_TTL <= MAX_TTL,primary,2565,2565,0,1.0
+A4,ToN,78,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2565,2565,0,1.0
+A4,ToN,78,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2565,2565,0,1.0
+A4,ToN,78,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2565,2565,0,1.0
+A4,ToN,78,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2565,2565,0,1.0
+A4,ToN,78,positive packets,primary,2565,2565,0,1.0
+A4,ToN,78,flags OR,primary,2565,2565,0,1.0
+A4,ToN,78,nonTCP zeros,primary,2565,2565,0,1.0
+A4,ToN,78,ICMP quotient,primary,2565,2565,0,1.0
+A4,ToN,78,IN bytes >= packets,extended,2565,2565,0,1.0
+A4,ToN,78,IN bytes <= packets * longest,extended,2565,2565,0,1.0
+A4,ToN,78,IN bytes <= packets * max IP,extended,2565,2565,0,1.0
+A4,ToN,78,IN duration <= flow,extended,2565,2565,0,1.0
+A4,ToN,78,IN zero packet implies zero bytes,extended,2565,2565,0,1.0
+A4,ToN,78,OUT bytes >= packets,extended,2565,2565,0,1.0
+A4,ToN,78,OUT bytes >= packets * shortest,extended,2565,2565,0,1.0
+A4,ToN,78,OUT bytes <= packets * longest,extended,2565,2565,0,1.0
+A4,ToN,78,OUT bytes >= packets * min IP,extended,2565,2565,0,1.0
+A4,ToN,78,OUT bytes <= packets * max IP,extended,2565,2565,0,1.0
+A4,ToN,78,OUT duration <= flow,extended,2565,2565,0,1.0
+A4,ToN,78,OUT zero packet implies zero bytes,extended,2565,2565,0,1.0
+A4,ToN,78,all_primary,primary,2565,2565,0,1.0
+A4,ToN,78,all_extended,extended,2565,2565,0,1.0
+A4,CIC,78,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27462,27462,0,1.0
+A4,CIC,78,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27462,27462,0,1.0
+A4,CIC,78,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27462,27462,0,1.0
+A4,CIC,78,MIN_TTL <= MAX_TTL,primary,27462,27462,0,1.0
+A4,CIC,78,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27462,27462,0,1.0
+A4,CIC,78,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27462,27462,0,1.0
+A4,CIC,78,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27462,27462,0,1.0
+A4,CIC,78,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27462,27462,0,1.0
+A4,CIC,78,positive packets,primary,27462,27462,0,1.0
+A4,CIC,78,flags OR,primary,27462,27462,0,1.0
+A4,CIC,78,nonTCP zeros,primary,27462,27462,0,1.0
+A4,CIC,78,ICMP quotient,primary,27462,27462,0,1.0
+A4,CIC,78,IN bytes >= packets,extended,27462,27462,0,1.0
+A4,CIC,78,IN bytes <= packets * longest,extended,27462,27462,0,1.0
+A4,CIC,78,IN bytes <= packets * max IP,extended,27462,27462,0,1.0
+A4,CIC,78,IN duration <= flow,extended,27462,27448,14,0.9994902046464205
+A4,CIC,78,IN zero packet implies zero bytes,extended,27462,27462,0,1.0
+A4,CIC,78,OUT bytes >= packets,extended,27462,27462,0,1.0
+A4,CIC,78,OUT bytes >= packets * shortest,extended,27462,27462,0,1.0
+A4,CIC,78,OUT bytes <= packets * longest,extended,27462,27462,0,1.0
+A4,CIC,78,OUT bytes >= packets * min IP,extended,27462,27462,0,1.0
+A4,CIC,78,OUT bytes <= packets * max IP,extended,27462,27462,0,1.0
+A4,CIC,78,OUT duration <= flow,extended,27462,27462,0,1.0
+A4,CIC,78,OUT zero packet implies zero bytes,extended,27462,27462,0,1.0
+A4,CIC,78,all_primary,primary,27462,27462,0,1.0
+A4,CIC,78,all_extended,extended,27462,27448,14,0.9994902046464205
+A4,ToN,79,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2566,2566,0,1.0
+A4,ToN,79,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2566,2566,0,1.0
+A4,ToN,79,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2566,2566,0,1.0
+A4,ToN,79,MIN_TTL <= MAX_TTL,primary,2566,2566,0,1.0
+A4,ToN,79,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2566,2566,0,1.0
+A4,ToN,79,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2566,2566,0,1.0
+A4,ToN,79,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2566,2566,0,1.0
+A4,ToN,79,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2566,2566,0,1.0
+A4,ToN,79,positive packets,primary,2566,2566,0,1.0
+A4,ToN,79,flags OR,primary,2566,2566,0,1.0
+A4,ToN,79,nonTCP zeros,primary,2566,2566,0,1.0
+A4,ToN,79,ICMP quotient,primary,2566,2566,0,1.0
+A4,ToN,79,IN bytes >= packets,extended,2566,2566,0,1.0
+A4,ToN,79,IN bytes <= packets * longest,extended,2566,2566,0,1.0
+A4,ToN,79,IN bytes <= packets * max IP,extended,2566,2566,0,1.0
+A4,ToN,79,IN duration <= flow,extended,2566,2566,0,1.0
+A4,ToN,79,IN zero packet implies zero bytes,extended,2566,2566,0,1.0
+A4,ToN,79,OUT bytes >= packets,extended,2566,2566,0,1.0
+A4,ToN,79,OUT bytes >= packets * shortest,extended,2566,2566,0,1.0
+A4,ToN,79,OUT bytes <= packets * longest,extended,2566,2566,0,1.0
+A4,ToN,79,OUT bytes >= packets * min IP,extended,2566,2566,0,1.0
+A4,ToN,79,OUT bytes <= packets * max IP,extended,2566,2566,0,1.0
+A4,ToN,79,OUT duration <= flow,extended,2566,2566,0,1.0
+A4,ToN,79,OUT zero packet implies zero bytes,extended,2566,2566,0,1.0
+A4,ToN,79,all_primary,primary,2566,2566,0,1.0
+A4,ToN,79,all_extended,extended,2566,2566,0,1.0
+A4,CIC,79,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27343,27343,0,1.0
+A4,CIC,79,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27343,27343,0,1.0
+A4,CIC,79,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27343,27343,0,1.0
+A4,CIC,79,MIN_TTL <= MAX_TTL,primary,27343,27343,0,1.0
+A4,CIC,79,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27343,27343,0,1.0
+A4,CIC,79,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27343,27343,0,1.0
+A4,CIC,79,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27343,27343,0,1.0
+A4,CIC,79,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27343,27343,0,1.0
+A4,CIC,79,positive packets,primary,27343,27343,0,1.0
+A4,CIC,79,flags OR,primary,27343,27343,0,1.0
+A4,CIC,79,nonTCP zeros,primary,27343,27343,0,1.0
+A4,CIC,79,ICMP quotient,primary,27343,27343,0,1.0
+A4,CIC,79,IN bytes >= packets,extended,27343,27343,0,1.0
+A4,CIC,79,IN bytes <= packets * longest,extended,27343,27343,0,1.0
+A4,CIC,79,IN bytes <= packets * max IP,extended,27343,27343,0,1.0
+A4,CIC,79,IN duration <= flow,extended,27343,27323,20,0.9992685513659804
+A4,CIC,79,IN zero packet implies zero bytes,extended,27343,27343,0,1.0
+A4,CIC,79,OUT bytes >= packets,extended,27343,27343,0,1.0
+A4,CIC,79,OUT bytes >= packets * shortest,extended,27343,27343,0,1.0
+A4,CIC,79,OUT bytes <= packets * longest,extended,27343,27343,0,1.0
+A4,CIC,79,OUT bytes >= packets * min IP,extended,27343,27343,0,1.0
+A4,CIC,79,OUT bytes <= packets * max IP,extended,27343,27343,0,1.0
+A4,CIC,79,OUT duration <= flow,extended,27343,27343,0,1.0
+A4,CIC,79,OUT zero packet implies zero bytes,extended,27343,27343,0,1.0
+A4,CIC,79,all_primary,primary,27343,27343,0,1.0
+A4,CIC,79,all_extended,extended,27343,27323,20,0.9992685513659804
+A4,ToN,80,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,2552,2552,0,1.0
+A4,ToN,80,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,2552,2552,0,1.0
+A4,ToN,80,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,2552,2552,0,1.0
+A4,ToN,80,MIN_TTL <= MAX_TTL,primary,2552,2552,0,1.0
+A4,ToN,80,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,2552,2552,0,1.0
+A4,ToN,80,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,2552,2552,0,1.0
+A4,ToN,80,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,2552,2552,0,1.0
+A4,ToN,80,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,2552,2552,0,1.0
+A4,ToN,80,positive packets,primary,2552,2552,0,1.0
+A4,ToN,80,flags OR,primary,2552,2552,0,1.0
+A4,ToN,80,nonTCP zeros,primary,2552,2552,0,1.0
+A4,ToN,80,ICMP quotient,primary,2552,2552,0,1.0
+A4,ToN,80,IN bytes >= packets,extended,2552,2552,0,1.0
+A4,ToN,80,IN bytes <= packets * longest,extended,2552,2552,0,1.0
+A4,ToN,80,IN bytes <= packets * max IP,extended,2552,2552,0,1.0
+A4,ToN,80,IN duration <= flow,extended,2552,2552,0,1.0
+A4,ToN,80,IN zero packet implies zero bytes,extended,2552,2552,0,1.0
+A4,ToN,80,OUT bytes >= packets,extended,2552,2552,0,1.0
+A4,ToN,80,OUT bytes >= packets * shortest,extended,2552,2552,0,1.0
+A4,ToN,80,OUT bytes <= packets * longest,extended,2552,2552,0,1.0
+A4,ToN,80,OUT bytes >= packets * min IP,extended,2552,2552,0,1.0
+A4,ToN,80,OUT bytes <= packets * max IP,extended,2552,2552,0,1.0
+A4,ToN,80,OUT duration <= flow,extended,2552,2552,0,1.0
+A4,ToN,80,OUT zero packet implies zero bytes,extended,2552,2552,0,1.0
+A4,ToN,80,all_primary,primary,2552,2552,0,1.0
+A4,ToN,80,all_extended,extended,2552,2552,0,1.0
+A4,CIC,80,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,27427,27427,0,1.0
+A4,CIC,80,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,27427,27427,0,1.0
+A4,CIC,80,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,27427,27427,0,1.0
+A4,CIC,80,MIN_TTL <= MAX_TTL,primary,27427,27427,0,1.0
+A4,CIC,80,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,27427,27427,0,1.0
+A4,CIC,80,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,27427,27427,0,1.0
+A4,CIC,80,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,27427,27427,0,1.0
+A4,CIC,80,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,27427,27427,0,1.0
+A4,CIC,80,positive packets,primary,27427,27427,0,1.0
+A4,CIC,80,flags OR,primary,27427,27427,0,1.0
+A4,CIC,80,nonTCP zeros,primary,27427,27427,0,1.0
+A4,CIC,80,ICMP quotient,primary,27427,27427,0,1.0
+A4,CIC,80,IN bytes >= packets,extended,27427,27427,0,1.0
+A4,CIC,80,IN bytes <= packets * longest,extended,27427,27427,0,1.0
+A4,CIC,80,IN bytes <= packets * max IP,extended,27427,27427,0,1.0
+A4,CIC,80,IN duration <= flow,extended,27427,27412,15,0.9994530936668247
+A4,CIC,80,IN zero packet implies zero bytes,extended,27427,27427,0,1.0
+A4,CIC,80,OUT bytes >= packets,extended,27427,27427,0,1.0
+A4,CIC,80,OUT bytes >= packets * shortest,extended,27427,27427,0,1.0
+A4,CIC,80,OUT bytes <= packets * longest,extended,27427,27427,0,1.0
+A4,CIC,80,OUT bytes >= packets * min IP,extended,27427,27427,0,1.0
+A4,CIC,80,OUT bytes <= packets * max IP,extended,27427,27427,0,1.0
+A4,CIC,80,OUT duration <= flow,extended,27427,27427,0,1.0
+A4,CIC,80,OUT zero packet implies zero bytes,extended,27427,27427,0,1.0
+A4,CIC,80,all_primary,primary,27427,27427,0,1.0
+A4,CIC,80,all_extended,extended,27427,27412,15,0.9994530936668247
+A4,UNSW,66,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,36557,36557,0,1.0
+A4,UNSW,66,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,36557,36557,0,1.0
+A4,UNSW,66,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,36557,36557,0,1.0
+A4,UNSW,66,MIN_TTL <= MAX_TTL,primary,36557,36557,0,1.0
+A4,UNSW,66,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,36557,36557,0,1.0
+A4,UNSW,66,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,36557,36557,0,1.0
+A4,UNSW,66,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,36557,36557,0,1.0
+A4,UNSW,66,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,36557,36557,0,1.0
+A4,UNSW,66,positive packets,primary,36557,36557,0,1.0
+A4,UNSW,66,flags OR,primary,36557,36557,0,1.0
+A4,UNSW,66,nonTCP zeros,primary,36557,36557,0,1.0
+A4,UNSW,66,ICMP quotient,primary,36557,36557,0,1.0
+A4,UNSW,66,IN bytes >= packets,extended,36557,36557,0,1.0
+A4,UNSW,66,IN bytes <= packets * longest,extended,36557,36557,0,1.0
+A4,UNSW,66,IN bytes <= packets * max IP,extended,36557,36557,0,1.0
+A4,UNSW,66,IN duration <= flow,extended,36557,36557,0,1.0
+A4,UNSW,66,IN zero packet implies zero bytes,extended,36557,36557,0,1.0
+A4,UNSW,66,OUT bytes >= packets,extended,36557,36557,0,1.0
+A4,UNSW,66,OUT bytes >= packets * shortest,extended,36557,36556,1,0.9999726454577783
+A4,UNSW,66,OUT bytes <= packets * longest,extended,36557,36557,0,1.0
+A4,UNSW,66,OUT bytes >= packets * min IP,extended,36557,36556,1,0.9999726454577783
+A4,UNSW,66,OUT bytes <= packets * max IP,extended,36557,36557,0,1.0
+A4,UNSW,66,OUT duration <= flow,extended,36557,36557,0,1.0
+A4,UNSW,66,OUT zero packet implies zero bytes,extended,36557,36557,0,1.0
+A4,UNSW,66,all_primary,primary,36557,36557,0,1.0
+A4,UNSW,66,all_extended,extended,36557,36556,1,0.9999726454577783
+A4,UNSW,67,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,33819,33819,0,1.0
+A4,UNSW,67,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,33819,33819,0,1.0
+A4,UNSW,67,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,33819,33819,0,1.0
+A4,UNSW,67,MIN_TTL <= MAX_TTL,primary,33819,33819,0,1.0
+A4,UNSW,67,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,33819,33819,0,1.0
+A4,UNSW,67,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,33819,33819,0,1.0
+A4,UNSW,67,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,33819,33819,0,1.0
+A4,UNSW,67,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,33819,33819,0,1.0
+A4,UNSW,67,positive packets,primary,33819,33819,0,1.0
+A4,UNSW,67,flags OR,primary,33819,33819,0,1.0
+A4,UNSW,67,nonTCP zeros,primary,33819,33819,0,1.0
+A4,UNSW,67,ICMP quotient,primary,33819,33819,0,1.0
+A4,UNSW,67,IN bytes >= packets,extended,33819,33819,0,1.0
+A4,UNSW,67,IN bytes <= packets * longest,extended,33819,33819,0,1.0
+A4,UNSW,67,IN bytes <= packets * max IP,extended,33819,33819,0,1.0
+A4,UNSW,67,IN duration <= flow,extended,33819,33819,0,1.0
+A4,UNSW,67,IN zero packet implies zero bytes,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT bytes >= packets,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT bytes >= packets * shortest,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT bytes <= packets * longest,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT bytes >= packets * min IP,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT bytes <= packets * max IP,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT duration <= flow,extended,33819,33819,0,1.0
+A4,UNSW,67,OUT zero packet implies zero bytes,extended,33819,33819,0,1.0
+A4,UNSW,67,all_primary,primary,33819,33819,0,1.0
+A4,UNSW,67,all_extended,extended,33819,33819,0,1.0
+A4,UNSW,68,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,39337,39337,0,1.0
+A4,UNSW,68,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,39337,39337,0,1.0
+A4,UNSW,68,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,39337,39337,0,1.0
+A4,UNSW,68,MIN_TTL <= MAX_TTL,primary,39337,39337,0,1.0
+A4,UNSW,68,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,39337,39337,0,1.0
+A4,UNSW,68,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,39337,39337,0,1.0
+A4,UNSW,68,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,39337,39337,0,1.0
+A4,UNSW,68,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,39337,39337,0,1.0
+A4,UNSW,68,positive packets,primary,39337,39337,0,1.0
+A4,UNSW,68,flags OR,primary,39337,39337,0,1.0
+A4,UNSW,68,nonTCP zeros,primary,39337,39337,0,1.0
+A4,UNSW,68,ICMP quotient,primary,39337,39337,0,1.0
+A4,UNSW,68,IN bytes >= packets,extended,39337,39337,0,1.0
+A4,UNSW,68,IN bytes <= packets * longest,extended,39337,39337,0,1.0
+A4,UNSW,68,IN bytes <= packets * max IP,extended,39337,39337,0,1.0
+A4,UNSW,68,IN duration <= flow,extended,39337,39337,0,1.0
+A4,UNSW,68,IN zero packet implies zero bytes,extended,39337,39337,0,1.0
+A4,UNSW,68,OUT bytes >= packets,extended,39337,39337,0,1.0
+A4,UNSW,68,OUT bytes >= packets * shortest,extended,39337,39333,4,0.9998983145638966
+A4,UNSW,68,OUT bytes <= packets * longest,extended,39337,39337,0,1.0
+A4,UNSW,68,OUT bytes >= packets * min IP,extended,39337,39333,4,0.9998983145638966
+A4,UNSW,68,OUT bytes <= packets * max IP,extended,39337,39337,0,1.0
+A4,UNSW,68,OUT duration <= flow,extended,39337,39337,0,1.0
+A4,UNSW,68,OUT zero packet implies zero bytes,extended,39337,39337,0,1.0
+A4,UNSW,68,all_primary,primary,39337,39337,0,1.0
+A4,UNSW,68,all_extended,extended,39337,39333,4,0.9998983145638966
+A4,UNSW,69,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,38196,38196,0,1.0
+A4,UNSW,69,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,38196,38196,0,1.0
+A4,UNSW,69,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,38196,38196,0,1.0
+A4,UNSW,69,MIN_TTL <= MAX_TTL,primary,38196,38196,0,1.0
+A4,UNSW,69,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,38196,38196,0,1.0
+A4,UNSW,69,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,38196,38196,0,1.0
+A4,UNSW,69,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,38196,38196,0,1.0
+A4,UNSW,69,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,38196,38196,0,1.0
+A4,UNSW,69,positive packets,primary,38196,38196,0,1.0
+A4,UNSW,69,flags OR,primary,38196,38196,0,1.0
+A4,UNSW,69,nonTCP zeros,primary,38196,38196,0,1.0
+A4,UNSW,69,ICMP quotient,primary,38196,38196,0,1.0
+A4,UNSW,69,IN bytes >= packets,extended,38196,38196,0,1.0
+A4,UNSW,69,IN bytes <= packets * longest,extended,38196,38196,0,1.0
+A4,UNSW,69,IN bytes <= packets * max IP,extended,38196,38196,0,1.0
+A4,UNSW,69,IN duration <= flow,extended,38196,38196,0,1.0
+A4,UNSW,69,IN zero packet implies zero bytes,extended,38196,38196,0,1.0
+A4,UNSW,69,OUT bytes >= packets,extended,38196,38196,0,1.0
+A4,UNSW,69,OUT bytes >= packets * shortest,extended,38196,38193,3,0.9999214577442664
+A4,UNSW,69,OUT bytes <= packets * longest,extended,38196,38196,0,1.0
+A4,UNSW,69,OUT bytes >= packets * min IP,extended,38196,38193,3,0.9999214577442664
+A4,UNSW,69,OUT bytes <= packets * max IP,extended,38196,38196,0,1.0
+A4,UNSW,69,OUT duration <= flow,extended,38196,38196,0,1.0
+A4,UNSW,69,OUT zero packet implies zero bytes,extended,38196,38196,0,1.0
+A4,UNSW,69,all_primary,primary,38196,38196,0,1.0
+A4,UNSW,69,all_extended,extended,38196,38193,3,0.9999214577442664
+A4,UNSW,70,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,42979,42979,0,1.0
+A4,UNSW,70,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,42979,42979,0,1.0
+A4,UNSW,70,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,42979,42979,0,1.0
+A4,UNSW,70,MIN_TTL <= MAX_TTL,primary,42979,42979,0,1.0
+A4,UNSW,70,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,42979,42979,0,1.0
+A4,UNSW,70,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,42979,42979,0,1.0
+A4,UNSW,70,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,42979,42979,0,1.0
+A4,UNSW,70,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,42979,42979,0,1.0
+A4,UNSW,70,positive packets,primary,42979,42979,0,1.0
+A4,UNSW,70,flags OR,primary,42979,42979,0,1.0
+A4,UNSW,70,nonTCP zeros,primary,42979,42979,0,1.0
+A4,UNSW,70,ICMP quotient,primary,42979,42979,0,1.0
+A4,UNSW,70,IN bytes >= packets,extended,42979,42979,0,1.0
+A4,UNSW,70,IN bytes <= packets * longest,extended,42979,42979,0,1.0
+A4,UNSW,70,IN bytes <= packets * max IP,extended,42979,42979,0,1.0
+A4,UNSW,70,IN duration <= flow,extended,42979,42979,0,1.0
+A4,UNSW,70,IN zero packet implies zero bytes,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT bytes >= packets,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT bytes >= packets * shortest,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT bytes <= packets * longest,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT bytes >= packets * min IP,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT bytes <= packets * max IP,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT duration <= flow,extended,42979,42979,0,1.0
+A4,UNSW,70,OUT zero packet implies zero bytes,extended,42979,42979,0,1.0
+A4,UNSW,70,all_primary,primary,42979,42979,0,1.0
+A4,UNSW,70,all_extended,extended,42979,42979,0,1.0
+A4,UNSW,71,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,37772,37772,0,1.0
+A4,UNSW,71,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,37772,37772,0,1.0
+A4,UNSW,71,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,37772,37772,0,1.0
+A4,UNSW,71,MIN_TTL <= MAX_TTL,primary,37772,37772,0,1.0
+A4,UNSW,71,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,37772,37772,0,1.0
+A4,UNSW,71,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,37772,37772,0,1.0
+A4,UNSW,71,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,37772,37772,0,1.0
+A4,UNSW,71,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,37772,37772,0,1.0
+A4,UNSW,71,positive packets,primary,37772,37772,0,1.0
+A4,UNSW,71,flags OR,primary,37772,37772,0,1.0
+A4,UNSW,71,nonTCP zeros,primary,37772,37772,0,1.0
+A4,UNSW,71,ICMP quotient,primary,37772,37772,0,1.0
+A4,UNSW,71,IN bytes >= packets,extended,37772,37772,0,1.0
+A4,UNSW,71,IN bytes <= packets * longest,extended,37772,37772,0,1.0
+A4,UNSW,71,IN bytes <= packets * max IP,extended,37772,37772,0,1.0
+A4,UNSW,71,IN duration <= flow,extended,37772,37772,0,1.0
+A4,UNSW,71,IN zero packet implies zero bytes,extended,37772,37772,0,1.0
+A4,UNSW,71,OUT bytes >= packets,extended,37772,37772,0,1.0
+A4,UNSW,71,OUT bytes >= packets * shortest,extended,37772,37769,3,0.9999205760881076
+A4,UNSW,71,OUT bytes <= packets * longest,extended,37772,37772,0,1.0
+A4,UNSW,71,OUT bytes >= packets * min IP,extended,37772,37769,3,0.9999205760881076
+A4,UNSW,71,OUT bytes <= packets * max IP,extended,37772,37772,0,1.0
+A4,UNSW,71,OUT duration <= flow,extended,37772,37772,0,1.0
+A4,UNSW,71,OUT zero packet implies zero bytes,extended,37772,37772,0,1.0
+A4,UNSW,71,all_primary,primary,37772,37772,0,1.0
+A4,UNSW,71,all_extended,extended,37772,37769,3,0.9999205760881076
+A4,UNSW,72,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,38969,38969,0,1.0
+A4,UNSW,72,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,38969,38969,0,1.0
+A4,UNSW,72,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,38969,38969,0,1.0
+A4,UNSW,72,MIN_TTL <= MAX_TTL,primary,38969,38969,0,1.0
+A4,UNSW,72,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,38969,38969,0,1.0
+A4,UNSW,72,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,38969,38969,0,1.0
+A4,UNSW,72,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,38969,38969,0,1.0
+A4,UNSW,72,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,38969,38969,0,1.0
+A4,UNSW,72,positive packets,primary,38969,38969,0,1.0
+A4,UNSW,72,flags OR,primary,38969,38969,0,1.0
+A4,UNSW,72,nonTCP zeros,primary,38969,38969,0,1.0
+A4,UNSW,72,ICMP quotient,primary,38969,38969,0,1.0
+A4,UNSW,72,IN bytes >= packets,extended,38969,38969,0,1.0
+A4,UNSW,72,IN bytes <= packets * longest,extended,38969,38969,0,1.0
+A4,UNSW,72,IN bytes <= packets * max IP,extended,38969,38969,0,1.0
+A4,UNSW,72,IN duration <= flow,extended,38969,38969,0,1.0
+A4,UNSW,72,IN zero packet implies zero bytes,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT bytes >= packets,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT bytes >= packets * shortest,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT bytes <= packets * longest,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT bytes >= packets * min IP,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT bytes <= packets * max IP,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT duration <= flow,extended,38969,38969,0,1.0
+A4,UNSW,72,OUT zero packet implies zero bytes,extended,38969,38969,0,1.0
+A4,UNSW,72,all_primary,primary,38969,38969,0,1.0
+A4,UNSW,72,all_extended,extended,38969,38969,0,1.0
+A4,UNSW,73,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,40498,40498,0,1.0
+A4,UNSW,73,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,40498,40498,0,1.0
+A4,UNSW,73,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,40498,40498,0,1.0
+A4,UNSW,73,MIN_TTL <= MAX_TTL,primary,40498,40498,0,1.0
+A4,UNSW,73,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,40498,40498,0,1.0
+A4,UNSW,73,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,40498,40498,0,1.0
+A4,UNSW,73,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,40498,40498,0,1.0
+A4,UNSW,73,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,40498,40498,0,1.0
+A4,UNSW,73,positive packets,primary,40498,40498,0,1.0
+A4,UNSW,73,flags OR,primary,40498,40498,0,1.0
+A4,UNSW,73,nonTCP zeros,primary,40498,40498,0,1.0
+A4,UNSW,73,ICMP quotient,primary,40498,40498,0,1.0
+A4,UNSW,73,IN bytes >= packets,extended,40498,40498,0,1.0
+A4,UNSW,73,IN bytes <= packets * longest,extended,40498,40498,0,1.0
+A4,UNSW,73,IN bytes <= packets * max IP,extended,40498,40498,0,1.0
+A4,UNSW,73,IN duration <= flow,extended,40498,40498,0,1.0
+A4,UNSW,73,IN zero packet implies zero bytes,extended,40498,40498,0,1.0
+A4,UNSW,73,OUT bytes >= packets,extended,40498,40498,0,1.0
+A4,UNSW,73,OUT bytes >= packets * shortest,extended,40498,40494,4,0.9999012296903551
+A4,UNSW,73,OUT bytes <= packets * longest,extended,40498,40498,0,1.0
+A4,UNSW,73,OUT bytes >= packets * min IP,extended,40498,40494,4,0.9999012296903551
+A4,UNSW,73,OUT bytes <= packets * max IP,extended,40498,40498,0,1.0
+A4,UNSW,73,OUT duration <= flow,extended,40498,40498,0,1.0
+A4,UNSW,73,OUT zero packet implies zero bytes,extended,40498,40498,0,1.0
+A4,UNSW,73,all_primary,primary,40498,40498,0,1.0
+A4,UNSW,73,all_extended,extended,40498,40494,4,0.9999012296903551
+A4,UNSW,74,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,39177,39177,0,1.0
+A4,UNSW,74,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,39177,39177,0,1.0
+A4,UNSW,74,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,39177,39177,0,1.0
+A4,UNSW,74,MIN_TTL <= MAX_TTL,primary,39177,39177,0,1.0
+A4,UNSW,74,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,39177,39177,0,1.0
+A4,UNSW,74,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,39177,39177,0,1.0
+A4,UNSW,74,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,39177,39177,0,1.0
+A4,UNSW,74,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,39177,39177,0,1.0
+A4,UNSW,74,positive packets,primary,39177,39177,0,1.0
+A4,UNSW,74,flags OR,primary,39177,39177,0,1.0
+A4,UNSW,74,nonTCP zeros,primary,39177,39177,0,1.0
+A4,UNSW,74,ICMP quotient,primary,39177,39177,0,1.0
+A4,UNSW,74,IN bytes >= packets,extended,39177,39177,0,1.0
+A4,UNSW,74,IN bytes <= packets * longest,extended,39177,39177,0,1.0
+A4,UNSW,74,IN bytes <= packets * max IP,extended,39177,39177,0,1.0
+A4,UNSW,74,IN duration <= flow,extended,39177,39177,0,1.0
+A4,UNSW,74,IN zero packet implies zero bytes,extended,39177,39177,0,1.0
+A4,UNSW,74,OUT bytes >= packets,extended,39177,39177,0,1.0
+A4,UNSW,74,OUT bytes >= packets * shortest,extended,39177,39174,3,0.999923424458228
+A4,UNSW,74,OUT bytes <= packets * longest,extended,39177,39177,0,1.0
+A4,UNSW,74,OUT bytes >= packets * min IP,extended,39177,39174,3,0.999923424458228
+A4,UNSW,74,OUT bytes <= packets * max IP,extended,39177,39177,0,1.0
+A4,UNSW,74,OUT duration <= flow,extended,39177,39177,0,1.0
+A4,UNSW,74,OUT zero packet implies zero bytes,extended,39177,39177,0,1.0
+A4,UNSW,74,all_primary,primary,39177,39177,0,1.0
+A4,UNSW,74,all_extended,extended,39177,39174,3,0.999923424458228
+A4,UNSW,75,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,41739,41739,0,1.0
+A4,UNSW,75,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,41739,41739,0,1.0
+A4,UNSW,75,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,41739,41739,0,1.0
+A4,UNSW,75,MIN_TTL <= MAX_TTL,primary,41739,41739,0,1.0
+A4,UNSW,75,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,41739,41739,0,1.0
+A4,UNSW,75,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,41739,41739,0,1.0
+A4,UNSW,75,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,41739,41739,0,1.0
+A4,UNSW,75,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,41739,41739,0,1.0
+A4,UNSW,75,positive packets,primary,41739,41739,0,1.0
+A4,UNSW,75,flags OR,primary,41739,41739,0,1.0
+A4,UNSW,75,nonTCP zeros,primary,41739,41739,0,1.0
+A4,UNSW,75,ICMP quotient,primary,41739,41739,0,1.0
+A4,UNSW,75,IN bytes >= packets,extended,41739,41739,0,1.0
+A4,UNSW,75,IN bytes <= packets * longest,extended,41739,41739,0,1.0
+A4,UNSW,75,IN bytes <= packets * max IP,extended,41739,41739,0,1.0
+A4,UNSW,75,IN duration <= flow,extended,41739,41739,0,1.0
+A4,UNSW,75,IN zero packet implies zero bytes,extended,41739,41739,0,1.0
+A4,UNSW,75,OUT bytes >= packets,extended,41739,41739,0,1.0
+A4,UNSW,75,OUT bytes >= packets * shortest,extended,41739,41734,5,0.9998802079589832
+A4,UNSW,75,OUT bytes <= packets * longest,extended,41739,41739,0,1.0
+A4,UNSW,75,OUT bytes >= packets * min IP,extended,41739,41734,5,0.9998802079589832
+A4,UNSW,75,OUT bytes <= packets * max IP,extended,41739,41739,0,1.0
+A4,UNSW,75,OUT duration <= flow,extended,41739,41739,0,1.0
+A4,UNSW,75,OUT zero packet implies zero bytes,extended,41739,41739,0,1.0
+A4,UNSW,75,all_primary,primary,41739,41739,0,1.0
+A4,UNSW,75,all_extended,extended,41739,41734,5,0.9998802079589832
+A4,UNSW,76,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,43363,43363,0,1.0
+A4,UNSW,76,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,43363,43363,0,1.0
+A4,UNSW,76,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,43363,43363,0,1.0
+A4,UNSW,76,MIN_TTL <= MAX_TTL,primary,43363,43363,0,1.0
+A4,UNSW,76,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,43363,43363,0,1.0
+A4,UNSW,76,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,43363,43363,0,1.0
+A4,UNSW,76,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,43363,43363,0,1.0
+A4,UNSW,76,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,43363,43363,0,1.0
+A4,UNSW,76,positive packets,primary,43363,43363,0,1.0
+A4,UNSW,76,flags OR,primary,43363,43363,0,1.0
+A4,UNSW,76,nonTCP zeros,primary,43363,43363,0,1.0
+A4,UNSW,76,ICMP quotient,primary,43363,43363,0,1.0
+A4,UNSW,76,IN bytes >= packets,extended,43363,43363,0,1.0
+A4,UNSW,76,IN bytes <= packets * longest,extended,43363,43363,0,1.0
+A4,UNSW,76,IN bytes <= packets * max IP,extended,43363,43363,0,1.0
+A4,UNSW,76,IN duration <= flow,extended,43363,43363,0,1.0
+A4,UNSW,76,IN zero packet implies zero bytes,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT bytes >= packets,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT bytes >= packets * shortest,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT bytes <= packets * longest,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT bytes >= packets * min IP,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT bytes <= packets * max IP,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT duration <= flow,extended,43363,43363,0,1.0
+A4,UNSW,76,OUT zero packet implies zero bytes,extended,43363,43363,0,1.0
+A4,UNSW,76,all_primary,primary,43363,43363,0,1.0
+A4,UNSW,76,all_extended,extended,43363,43363,0,1.0
+A4,UNSW,77,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,39985,39985,0,1.0
+A4,UNSW,77,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,39985,39985,0,1.0
+A4,UNSW,77,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,39985,39985,0,1.0
+A4,UNSW,77,MIN_TTL <= MAX_TTL,primary,39985,39985,0,1.0
+A4,UNSW,77,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,39985,39985,0,1.0
+A4,UNSW,77,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,39985,39985,0,1.0
+A4,UNSW,77,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,39985,39985,0,1.0
+A4,UNSW,77,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,39985,39985,0,1.0
+A4,UNSW,77,positive packets,primary,39985,39985,0,1.0
+A4,UNSW,77,flags OR,primary,39985,39985,0,1.0
+A4,UNSW,77,nonTCP zeros,primary,39985,39985,0,1.0
+A4,UNSW,77,ICMP quotient,primary,39985,39985,0,1.0
+A4,UNSW,77,IN bytes >= packets,extended,39985,39985,0,1.0
+A4,UNSW,77,IN bytes <= packets * longest,extended,39985,39985,0,1.0
+A4,UNSW,77,IN bytes <= packets * max IP,extended,39985,39985,0,1.0
+A4,UNSW,77,IN duration <= flow,extended,39985,39985,0,1.0
+A4,UNSW,77,IN zero packet implies zero bytes,extended,39985,39985,0,1.0
+A4,UNSW,77,OUT bytes >= packets,extended,39985,39985,0,1.0
+A4,UNSW,77,OUT bytes >= packets * shortest,extended,39985,39984,1,0.9999749906214831
+A4,UNSW,77,OUT bytes <= packets * longest,extended,39985,39985,0,1.0
+A4,UNSW,77,OUT bytes >= packets * min IP,extended,39985,39984,1,0.9999749906214831
+A4,UNSW,77,OUT bytes <= packets * max IP,extended,39985,39985,0,1.0
+A4,UNSW,77,OUT duration <= flow,extended,39985,39985,0,1.0
+A4,UNSW,77,OUT zero packet implies zero bytes,extended,39985,39985,0,1.0
+A4,UNSW,77,all_primary,primary,39985,39985,0,1.0
+A4,UNSW,77,all_extended,extended,39985,39984,1,0.9999749906214831
+A4,UNSW,78,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,37791,37791,0,1.0
+A4,UNSW,78,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,37791,37791,0,1.0
+A4,UNSW,78,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,37791,37791,0,1.0
+A4,UNSW,78,MIN_TTL <= MAX_TTL,primary,37791,37791,0,1.0
+A4,UNSW,78,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,37791,37791,0,1.0
+A4,UNSW,78,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,37791,37791,0,1.0
+A4,UNSW,78,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,37791,37791,0,1.0
+A4,UNSW,78,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,37791,37791,0,1.0
+A4,UNSW,78,positive packets,primary,37791,37791,0,1.0
+A4,UNSW,78,flags OR,primary,37791,37791,0,1.0
+A4,UNSW,78,nonTCP zeros,primary,37791,37791,0,1.0
+A4,UNSW,78,ICMP quotient,primary,37791,37791,0,1.0
+A4,UNSW,78,IN bytes >= packets,extended,37791,37791,0,1.0
+A4,UNSW,78,IN bytes <= packets * longest,extended,37791,37791,0,1.0
+A4,UNSW,78,IN bytes <= packets * max IP,extended,37791,37791,0,1.0
+A4,UNSW,78,IN duration <= flow,extended,37791,37791,0,1.0
+A4,UNSW,78,IN zero packet implies zero bytes,extended,37791,37791,0,1.0
+A4,UNSW,78,OUT bytes >= packets,extended,37791,37791,0,1.0
+A4,UNSW,78,OUT bytes >= packets * shortest,extended,37791,37787,4,0.9998941546929163
+A4,UNSW,78,OUT bytes <= packets * longest,extended,37791,37791,0,1.0
+A4,UNSW,78,OUT bytes >= packets * min IP,extended,37791,37787,4,0.9998941546929163
+A4,UNSW,78,OUT bytes <= packets * max IP,extended,37791,37791,0,1.0
+A4,UNSW,78,OUT duration <= flow,extended,37791,37791,0,1.0
+A4,UNSW,78,OUT zero packet implies zero bytes,extended,37791,37791,0,1.0
+A4,UNSW,78,all_primary,primary,37791,37791,0,1.0
+A4,UNSW,78,all_extended,extended,37791,37787,4,0.9998941546929163
+A4,UNSW,79,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,42084,42084,0,1.0
+A4,UNSW,79,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,42084,42084,0,1.0
+A4,UNSW,79,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,42084,42084,0,1.0
+A4,UNSW,79,MIN_TTL <= MAX_TTL,primary,42084,42084,0,1.0
+A4,UNSW,79,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,42084,42084,0,1.0
+A4,UNSW,79,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,42084,42084,0,1.0
+A4,UNSW,79,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,42084,42084,0,1.0
+A4,UNSW,79,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,42084,42084,0,1.0
+A4,UNSW,79,positive packets,primary,42084,42084,0,1.0
+A4,UNSW,79,flags OR,primary,42084,42084,0,1.0
+A4,UNSW,79,nonTCP zeros,primary,42084,42084,0,1.0
+A4,UNSW,79,ICMP quotient,primary,42084,42084,0,1.0
+A4,UNSW,79,IN bytes >= packets,extended,42084,42084,0,1.0
+A4,UNSW,79,IN bytes <= packets * longest,extended,42084,42084,0,1.0
+A4,UNSW,79,IN bytes <= packets * max IP,extended,42084,42084,0,1.0
+A4,UNSW,79,IN duration <= flow,extended,42084,42084,0,1.0
+A4,UNSW,79,IN zero packet implies zero bytes,extended,42084,42084,0,1.0
+A4,UNSW,79,OUT bytes >= packets,extended,42084,42084,0,1.0
+A4,UNSW,79,OUT bytes >= packets * shortest,extended,42084,42079,5,0.9998811900009504
+A4,UNSW,79,OUT bytes <= packets * longest,extended,42084,42084,0,1.0
+A4,UNSW,79,OUT bytes >= packets * min IP,extended,42084,42079,5,0.9998811900009504
+A4,UNSW,79,OUT bytes <= packets * max IP,extended,42084,42084,0,1.0
+A4,UNSW,79,OUT duration <= flow,extended,42084,42084,0,1.0
+A4,UNSW,79,OUT zero packet implies zero bytes,extended,42084,42084,0,1.0
+A4,UNSW,79,all_primary,primary,42084,42084,0,1.0
+A4,UNSW,79,all_extended,extended,42084,42079,5,0.9998811900009504
+A4,UNSW,80,FLOW_START_MILLISECONDS <= FLOW_END_MILLISECONDS,primary,39098,39098,0,1.0
+A4,UNSW,80,SHORTEST_FLOW_PKT <= LONGEST_FLOW_PKT,primary,39098,39098,0,1.0
+A4,UNSW,80,MIN_IP_PKT_LEN <= MAX_IP_PKT_LEN,primary,39098,39098,0,1.0
+A4,UNSW,80,MIN_TTL <= MAX_TTL,primary,39098,39098,0,1.0
+A4,UNSW,80,RETRANSMITTED_IN_BYTES <= IN_BYTES,primary,39098,39098,0,1.0
+A4,UNSW,80,RETRANSMITTED_IN_PKTS <= IN_PKTS,primary,39098,39098,0,1.0
+A4,UNSW,80,RETRANSMITTED_OUT_BYTES <= OUT_BYTES,primary,39098,39098,0,1.0
+A4,UNSW,80,RETRANSMITTED_OUT_PKTS <= OUT_PKTS,primary,39098,39098,0,1.0
+A4,UNSW,80,positive packets,primary,39098,39098,0,1.0
+A4,UNSW,80,flags OR,primary,39098,39098,0,1.0
+A4,UNSW,80,nonTCP zeros,primary,39098,39098,0,1.0
+A4,UNSW,80,ICMP quotient,primary,39098,39098,0,1.0
+A4,UNSW,80,IN bytes >= packets,extended,39098,39098,0,1.0
+A4,UNSW,80,IN bytes <= packets * longest,extended,39098,39098,0,1.0
+A4,UNSW,80,IN bytes <= packets * max IP,extended,39098,39098,0,1.0
+A4,UNSW,80,IN duration <= flow,extended,39098,39098,0,1.0
+A4,UNSW,80,IN zero packet implies zero bytes,extended,39098,39098,0,1.0
+A4,UNSW,80,OUT bytes >= packets,extended,39098,39098,0,1.0
+A4,UNSW,80,OUT bytes >= packets * shortest,extended,39098,39096,2,0.9999488464883114
+A4,UNSW,80,OUT bytes <= packets * longest,extended,39098,39098,0,1.0
+A4,UNSW,80,OUT bytes >= packets * min IP,extended,39098,39096,2,0.9999488464883114
+A4,UNSW,80,OUT bytes <= packets * max IP,extended,39098,39098,0,1.0
+A4,UNSW,80,OUT duration <= flow,extended,39098,39098,0,1.0
+A4,UNSW,80,OUT zero packet implies zero bytes,extended,39098,39098,0,1.0
+A4,UNSW,80,all_primary,primary,39098,39098,0,1.0
+A4,UNSW,80,all_extended,extended,39098,39096,2,0.9999488464883114

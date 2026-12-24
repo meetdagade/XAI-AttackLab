@@ -1,0 +1,15 @@
+model,explainer,seed,sum,size
+mlp,ig,42,11.0,19
+mlp,ig,101,13.0,20
+mlp,lime,42,0.0,19
+mlp,lime,101,0.0,20
+mlp,shap,42,8.0,19
+mlp,shap,101,12.0,20
+rf,lime,42,12.0,20
+rf,lime,101,13.0,21
+rf,shap,42,4.0,20
+rf,shap,101,7.0,21
+xgb,lime,42,0.0,18
+xgb,lime,101,0.0,19
+xgb,shap,42,11.0,18
+xgb,shap,101,11.0,19

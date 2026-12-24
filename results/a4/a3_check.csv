@@ -1,0 +1,7 @@
+dataset,measure,original_decision,estimate,pair_invalid,limits_match
+CIC,R_int,inconclusive,1.1231695487297915,62,True
+CIC,R_cont,material overstatement,1.8287636156808993,62,True
+ToN,R_int,material overstatement,1.1694371048540542,0,True
+ToN,R_cont,material overstatement,1.7156055104913548,0,True
+UNSW,R_int,material overstatement,1.2983053381186167,0,True
+UNSW,R_cont,material overstatement,2.303871309489944,0,True

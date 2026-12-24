@@ -1,0 +1,56 @@
+{
+  "a": {
+    "n": 2800,
+    "violations": 0,
+    "unchanged": 40,
+    "max_norm": 1.0
+  },
+  "b": {
+    "n": 2240,
+    "violations": 0,
+    "unchanged": 0,
+    "max_norm": 1.0
+  },
+  "c": {
+    "n": 2240,
+    "violations": 0,
+    "unchanged": 125,
+    "max_norm": 1.0
+  },
+  "d": {
+    "n": 1200,
+    "violations": 0,
+    "unchanged": 12,
+    "max_norm": 0.9986990392208099
+  },
+  "metric": {
+    "n": 700,
+    "violations": 0,
+    "unchanged": 14,
+    "max_norm": 0.25
+  },
+  "transfer": {
+    "n": 600,
+    "violations": 0,
+    "unchanged": 14,
+    "max_norm": 0.25
+  },
+  "ensemble": {
+    "n": 300,
+    "violations": 0,
+    "unchanged": 1,
+    "max_norm": 0.25
+  },
+  "filter_b": {
+    "n": 90,
+    "violations": 0,
+    "unchanged": 0,
+    "max_norm": 0.25
+  },
+  "training": {
+    "n": 1200,
+    "violations": 0,
+    "unchanged": 0,
+    "max_norm": 0.25
+  }
+}
