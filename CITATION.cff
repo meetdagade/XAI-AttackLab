@@ -1,14 +1,41 @@
 cff-version: 1.2.0
-message: "Please cite this software and cite the datasets separately as described in DATA_AVAILABILITY.md."
-title: "XAI-AttackLab"
+message: "Please cite this software and cite the underlying datasets separately as described in DATA_AVAILABILITY.md."
+title: "XAI-AttackLab: Feasibility Constraints and Explanation Manipulation on NetFlow v3"
 type: software
 authors:
   - family-names: Dagade
     given-names: Meet
+    email: meetdagade@gmail.com
+    affiliation: "Department of Artificial Intelligence and Machine Learning, Symbiosis Institute of Technology, Pune, India"
+  - family-names: Shah
+    given-names: Dharmit
+    email: dharmitshah2007@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Symbiosis Institute of Technology, Pune, India"
+  - family-names: Shah
+    given-names: Pranil
+    email: pranilshah08@gmail.com
+    affiliation: "Department of Artificial Intelligence and Machine Learning, Symbiosis Institute of Technology, Pune, India"
+  - family-names: Gajjar
+    given-names: Ansh
+    email: anshpgajjar@gmail.com
+    affiliation: "Department of Artificial Intelligence and Machine Learning, Symbiosis Institute of Technology, Pune, India"
+  - family-names: Dave
+    given-names: Karan
+    email: karandave1210@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Symbiosis Institute of Technology, Pune, India"
+  - family-names: Postiwala
+    given-names: Vatsal
+    email: vatsalposty01@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Symbiosis Institute of Technology, Pune, India"
 version: "0.1.0"
+date-released: "2026-12-24"
 license: MIT
-abstract: "Offline measurement of explanation stability under feature constraints on archived network flows."
+repository-code: "https://github.com/meetdagade/XAI-AttackLab"
+abstract: "Offline, leakage-controlled measurement suite decomposing how feasibility constraints limit prediction-preserving explanation manipulation across NetFlow v3, DistriNet CICIDS2017, and multi-scenario CTU-13."
 keywords:
-  - explainability
-  - network intrusion detection
+  - explainable-ai
+  - network-intrusion-detection
+  - adversarial-explanations
+  - integrated-gradients
+  - netflow-v3
   - reproducibility
